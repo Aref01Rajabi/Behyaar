@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows7.0</TargetFramework>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="Avatar\no-profile-image.jpg" />
+    <None Remove="Icons\Follow_up.png" />
+    <None Remove="Icons\RadioTherapy.png" />
+    <None Remove="Icons\Registery.png" />
+    <None Remove="Icons\Scan.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Prism.Wpf" Version="8.1.97" />
+    <PackageReference Include="Telerik.UI.for.Wpf.60.Xaml" Version="2025.1.211" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Avatar\no-profile-image.jpg" />
+    <Resource Include="Icons\Follow_up.png" />
+    <Resource Include="Icons\RadioTherapy.png" />
+    <Resource Include="Icons\Registery.png" />
+    <Resource Include="Icons\Scan.png" />
+  </ItemGroup>
+</Project>

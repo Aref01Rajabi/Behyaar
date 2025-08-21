@@ -1,0 +1,109 @@
+﻿<Window x:Class="OisBehyaar.Views.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:prism="http://prismlibrary.com/"
+        prism:ViewModelLocator.AutoWireViewModel="True"
+        Title="{Binding Title}"
+        WindowStartupLocation="CenterScreen"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        WindowState="Maximized">
+
+    <Window.Resources>
+        <CollectionViewSource x:Key="ConnectionsView" Source="{Binding Connections}"/> 
+    </Window.Resources>
+
+    <Border Background="#0d1e2b">
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="22*"/>
+            </Grid.RowDefinitions>
+
+            <Grid Grid.Row="0" Margin="0 0 0 5" Background="#112c41">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="150"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <DockPanel Margin="8,2,2,0" Background="#112c41">
+                    <Image Source="D:\Others\Icons\telescope_500px.png" Width="34" Height="34" HorizontalAlignment="Left"/>
+
+                    <Label Grid.Column="0" Content="TPS App" FontSize="17" Foreground="Wheat" FontWeight="Bold" Height="30" Width="100" VerticalAlignment="Center"/>
+                </DockPanel>
+
+                <telerik:RadMenu FontWeight="Bold" Grid.Column="1" Background="#112c41" telerik:StyleManager.Theme="Expression_Dark" Height="28" VerticalAlignment="Center">
+                    <telerik:RadMenuItem FontSize="13" VerticalContentAlignment="Center" HorizontalContentAlignment="Center" Header="File" Height="30" Width="50">
+                        <telerik:RadMenuItem Header="asdasd"/>
+                        <telerik:RadMenuItem Header="asdasd"/>
+                        <telerik:RadMenuItem Header="asdasd"/>
+                        <telerik:RadMenuItem Header="asdasd"/>
+                        <telerik:RadMenuItem Header="asdasd"/>
+                        <telerik:RadMenuItem Header="asdasd"/>
+                    </telerik:RadMenuItem>
+
+                    <telerik:RadMenuItem FontSize="13" VerticalContentAlignment="Center" HorizontalContentAlignment="Center" Height="30" Width="50" Header="Edit">
+                        <telerik:RadMenuItem Header="asdasd"/>
+                        <telerik:RadMenuItem Header="asdasd"/>
+                        <telerik:RadMenuItem Header="asdasd"/>
+                        <telerik:RadMenuItem Header="asdasd"/>
+                        <telerik:RadMenuItem Header="asdasd"/>
+                        <telerik:RadMenuItem Header="asdasd"/>
+                    </telerik:RadMenuItem>
+
+                    <telerik:RadMenuItem FontSize="13" VerticalContentAlignment="Center" HorizontalContentAlignment="Center" Height="30" Width="50" Header="Add">
+                        <telerik:RadMenuItem Header="asdasd"/>
+                        <telerik:RadMenuItem Header="asdasd"/>
+                        <telerik:RadMenuItem Header="asdasd"/>
+                        <telerik:RadMenuItem Header="asdasd"/>
+                        <telerik:RadMenuItem Header="asdasd"/>
+                        <telerik:RadMenuItem Header="asdasd"/>
+                    </telerik:RadMenuItem>
+                </telerik:RadMenu>
+            </Grid>
+
+
+
+
+
+
+
+            <Grid Grid.Row="1">
+
+
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*" MinWidth="500"/>
+                </Grid.ColumnDefinitions>
+
+
+
+                <telerik:RadTabControl Background="#0d121a" Margin="10,5,5,10" Grid.Column="0" telerik:StyleManager.Theme="Expression_Dark" prism:RegionManager.RegionName="TabControlRegion">
+
+                    <telerik:RadTabItem Width="70" Header="Tasks">
+                        <ContentControl prism:RegionManager.RegionName="TabTaskRegion"></ContentControl>
+                    </telerik:RadTabItem>
+
+
+                    <telerik:RadTabItem Header="Patients" Width="70">
+                        <ContentControl prism:RegionManager.RegionName="TabPatientRegion"></ContentControl>
+                    </telerik:RadTabItem>
+
+
+                    <telerik:RadTabItem Header="TimeLine" Width="70">
+                        <ContentControl prism:RegionManager.RegionName="TabTimeLineRegion"></ContentControl>
+                        <!--<Grid Margin="1" Height="470" Width="490">
+                            <telerik:RadScheduleView AppointmentsSource="{Binding Appointmeny}">
+
+                            </telerik:RadScheduleView>
+                        </Grid>-->
+                    </telerik:RadTabItem>
+                </telerik:RadTabControl>
+
+
+                <Grid Grid.Column="1">
+                    <ContentControl prism:RegionManager.RegionName="DetailInfoRegion"></ContentControl>
+                </Grid>
+            </Grid>
+        </Grid>
+    </Border>
+</Window>
