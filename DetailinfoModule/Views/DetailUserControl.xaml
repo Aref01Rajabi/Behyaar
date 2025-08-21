@@ -3,7 +3,8 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:prism="http://prismlibrary.com/"
              prism:ViewModelLocator.AutoWireViewModel="True"
-             xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation">
+             xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+             Foreground="#F0D9C4">
     <UserControl.Resources>
 
         <DropShadowEffect x:Key="DropShadow" 
@@ -67,7 +68,7 @@
         </Style>
     </UserControl.Resources>
 
-    <Grid Background="#5d7e80">
+    <Grid Background="Transparent" Margin="10,5,5,10">
         <Grid.RowDefinitions>
             <RowDefinition Height="Auto"/>
             <RowDefinition Height="Auto"/>
@@ -82,9 +83,9 @@
             </Grid.ColumnDefinitions>
 
             <Border BorderThickness="2"
-                BorderBrush="#192f30"
+                BorderBrush="#2596be"
                 CornerRadius="10"
-                Background="#192f30"
+                Background="Transparent"
                 Grid.Column="0"
                 Width="200"
                 Height="250"
@@ -104,7 +105,7 @@
                 </Image>
             </Border>
 
-            <Border CornerRadius="10" BorderBrush="#223e40" BorderThickness="2" Background="#5d7e80" Grid.Column="1" Padding="10" Margin="2.5,0">
+            <Border CornerRadius="10" BorderBrush="#2596be" BorderThickness="2" Background="Transparent" Grid.Column="1" Padding="10" Margin="2.5,0">
                 <StackPanel Orientation="Vertical">
                     <StackPanel Orientation="Horizontal" Margin="0,5">
                         <TextBlock Text="Name:" FontWeight="Bold" Margin="0,0,5,0"/>
@@ -125,12 +126,12 @@
                 </StackPanel>
             </Border>
 
-            <Border CornerRadius="10" BorderBrush="#223e40" BorderThickness="2"  Background="Transparent" Grid.Column="2" Padding="10" Margin="0">
-                <TextBlock Text="{Binding MedicalHistory}" TextWrapping="Wrap"/>
+            <Border CornerRadius="10" BorderBrush="#2596be" BorderThickness="2"  Background="Transparent" Grid.Column="2" Padding="10" Margin="0">
+                <TextBlock Text="nothing" TextWrapping="Wrap"/>
             </Border>
         </Grid>
 
-        <Border CornerRadius="10" BorderBrush="#223e40" BorderThickness="2" Background="Transparent" Grid.Row="1" Margin="5,0,5,2.5" Padding="10">
+        <Border CornerRadius="10" BorderBrush="#2596be" BorderThickness="2" Background="Transparent" Grid.Row="1" Margin="5,0,5,2.5" Padding="10">
             <StackPanel>
                 <StackPanel Orientation="Horizontal" Margin="5">
                     <TextBlock Text="Treatment Type: " FontWeight="Bold"/>
@@ -154,7 +155,7 @@
                 </StackPanel>
             </StackPanel>
         </Border>
-        <Border CornerRadius="10" BorderBrush="#223e40" BorderThickness="2" Background="Transparent" Grid.Row="2" Margin="5,0,5,2.5">
+        <Border CornerRadius="10" BorderBrush="#2596be" BorderThickness="2" Background="Transparent" Grid.Row="2" Margin="5,0,5,2.5">
             <Grid>
                 <Grid.RowDefinitions>
                     <RowDefinition Height="Auto"/>
@@ -174,7 +175,7 @@
                           Margin="10">
                     <ScrollViewer.Resources>
                         <Style TargetType="{x:Type Thumb}">
-                            <Setter Property="Background" Value="#223e40"/>
+                            <Setter Property="Background" Value="#2596be"/>
                             <Setter Property="Opacity" Value="0.6"/>
                             <Setter Property="Template">
                                 <Setter.Value>
