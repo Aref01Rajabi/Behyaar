@@ -155,7 +155,7 @@
                 </StackPanel>
             </StackPanel>
         </Border>
-        <Border CornerRadius="10" BorderBrush="#2596be" BorderThickness="2" Background="Transparent" Grid.Row="2" Margin="5,0,5,2.5">
+        <Border CornerRadius="10" BorderBrush="#2596be" BorderThickness="2" Background="Transparent" Grid.Row="2" Margin="5,0,5,2.5" Padding="15">
             <Grid>
                 <Grid.RowDefinitions>
                     <RowDefinition Height="Auto"/>
@@ -172,7 +172,7 @@
                           HorizontalScrollBarVisibility="Auto"
                           VerticalScrollBarVisibility="Disabled"
                           VerticalAlignment="Stretch"
-                          Margin="10">
+                          Padding="17,0,17,0">
                     <ScrollViewer.Resources>
                         <Style TargetType="{x:Type Thumb}">
                             <Setter Property="Background" Value="#2596be"/>
@@ -218,7 +218,7 @@
                             HorizontalAlignment="Center" 
                             VerticalAlignment="Center">
 
-                        <ItemsControl Padding="10" ItemsSource="{Binding CarePath}">
+                        <ItemsControl  ItemsSource="{Binding CarePath}">
                             <ItemsControl.ItemsPanel>
                                 <ItemsPanelTemplate>
                                     <StackPanel Orientation="Horizontal" VerticalAlignment="Center"/>
@@ -227,7 +227,7 @@
 
                             <ItemsControl.ItemTemplate>
                                 <DataTemplate>
-                                    <StackPanel Margin="20" HorizontalAlignment="Center" Style="{StaticResource HoverScaleStackPanel}">
+                                    <StackPanel Margin="2" HorizontalAlignment="Center" Style="{StaticResource HoverScaleStackPanel}">
                                         <telerik:RadButton Style="{StaticResource FlatButtonStyle}"
                                             Command="{Binding DataContext.currentTask, RelativeSource={RelativeSource AncestorType=UserControl}}"
                                             IsEnabled="{Binding isenalbed}"
