@@ -9,13 +9,13 @@ namespace TabPatientModule
     {
         public void OnInitialized(IContainerProvider containerProvider)
         {
-            var regionManager = containerProvider.Resolve<IRegionManager>();
-            regionManager.RegisterViewWithRegion("TabPatientRegion", typeof(TabPatientView));
+            //var regionManager = containerProvider.Resolve<IRegionManager>();
+            //regionManager.RegisterViewWithRegion("TabPatientRegion", typeof(TabPatientView));
         }
 
         public void RegisterTypes(IContainerRegistry containerRegistry)
         {
-
+            containerRegistry.RegisterForNavigation<TabPatientView>();
         }
     }
 }

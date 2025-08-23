@@ -9,6 +9,7 @@
              xmlns:prism="http://prismlibrary.com/"
              prism:ViewModelLocator.AutoWireViewModel="True" 
              xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation">
+    
     <Grid>
         <Grid.RowDefinitions>
             <RowDefinition Height="45"/>

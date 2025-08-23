@@ -1,6 +1,9 @@
 ﻿using System.Collections.ObjectModel;
 using System;
 using System.Windows;
+using Prism.Regions;
+using TabTaskModule.Views;
+using TabPatientModule.Views;
 
 namespace OisBehyaar.Views
 {
@@ -9,9 +12,17 @@ namespace OisBehyaar.Views
     /// </summary>
     public partial class MainWindow : Window
     {
-        public MainWindow()
+        private readonly IRegionManager _regionManager;
+        public MainWindow(IRegionManager regionManager)
         {
             InitializeComponent();
+            _regionManager = regionManager;
+        }
+
+        private void Window_Loaded(object sender, RoutedEventArgs e)
+        {
+            _regionManager.RequestNavigate("TabTaskRegion", nameof(TabTaskView));
+            _regionManager.RequestNavigate("TabPatientRegion", nameof(TabPatientView));
         }
     }
 }

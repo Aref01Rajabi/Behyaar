@@ -9,22 +9,30 @@ using System.ComponentModel;
 using System.Linq;
 using System.Windows.Data;
 using System.Windows.Input;
+using TabTaskModule.Views;
 using Telerik.Windows.Controls;
 using Telerik.Windows.Controls.ScheduleView;
+using DelegateCommand = Prism.Commands.DelegateCommand;
 
 
 namespace OisBehyaar.ViewModels
 {
     public class MainWindowViewModel : BindableBase
     {
-        //private readonly IModuleManager _moduleManager;
-        //private readonly IRegionManager _regionManager;
-        public MainWindowViewModel(IRegionManager regionManager/*, IModuleManager moduleManager*/)
+        //public ICommand LoadedCommand { get; }
+        IRegionManager _regionManager;
+
+        public MainWindowViewModel(IRegionManager regionManager)
         {
-            regionManager.RegisterViewWithRegion("DetailInfoRegion", typeof(DetailUserControl));
-            //_moduleManager = moduleManager;
-            //_regionManager = regionManager;
+            //LoadedCommand = new DelegateCommand(OnLoaded);
+            _regionManager = regionManager;
+            _regionManager.RegisterViewWithRegion("DetailInfoRegion", typeof(DetailUserControl));
         }
+
+        //private void OnLoaded()
+        //{
+        //    _regionManager.RequestNavigate("TabTaskRegion", nameof(TabTaskView));
+        //}
     }
 }
 

@@ -12,7 +12,7 @@ using DataBase.Interfaces;
 
 namespace TabTaskModule.ViewModels
 {
-    public class TabTaskViewViewModel : BindableBase
+    public class TabTaskViewModel : BindableBase
     {
         public ObservableCollection<DateTime> AvailableAppointmentDates { get; set; }
         public ObservableCollection<PatientModel> AllPatients { get; set; }
@@ -53,7 +53,7 @@ namespace TabTaskModule.ViewModels
 
 
         //private readonly ILoadPatient _loadPatient;
-        public TabTaskViewViewModel(/*ILoadPatient loadPatient*/)
+        public TabTaskViewModel(/*ILoadPatient loadPatient*/)
         {
             //_loadPatient = loadPatient;
             //AllPatients = _loadPatient.LoadMethod();

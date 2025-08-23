@@ -25,27 +25,6 @@ namespace OisBehyaar
             moduleCatalog.AddModule<TabTaskModule.TabTaskModuleModule>();
             moduleCatalog.AddModule<TabPatientModule.TabPatientModuleModule>();
             moduleCatalog.AddModule<DetailinfoModule.DetailinfoModuleModule>();
-            //base.ConfigureModuleCatalog(moduleCatalog);
-
-            //moduleCatalog.AddModule
-            //    (
-            //    new ModuleInfo
-            //    {
-            //        ModuleName = "TabTaskModule",
-            //        ModuleType = "TabTaskModule.TabTaskModuleModule",
-            //        InitializationMode = InitializationMode.OnDemand
-            //    }
-            //    );
-
-            //moduleCatalog.AddModule
-            //    (
-            //    new ModuleInfo
-            //    {
-            //        ModuleName = "TabTaskModule",
-            //        ModuleType = "TabPatientModule.TabPatientModuleModule",
-            //        InitializationMode = InitializationMode.OnDemand
-            //    }
-            //    );
         }
     }
 }
