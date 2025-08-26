@@ -23,6 +23,8 @@ namespace DataBase.Services
                 Age = 45,
                 Gender = "Man",
                 Appointmeny = new DateTime(1998, 12, 19, 12, 00, 00),
+                StartTime = new TimeOnly(10,15),
+                EndTime = new TimeOnly(10,30),
                 Grade = "A",
                 Stages = new List<PatientModel.Stage>
                 {
@@ -36,13 +38,15 @@ namespace DataBase.Services
             new PatientModel()
             {
                 Id = 2,
-                Task = "Radio Therapy Step 3",
+                Task = "Radio Therapy Step 4",
                 FirstName = "Kian",
                 LastName = "Dadkhah1",
                 Mobile = "09998887777",
                 Age = 45,
                 Gender = "Man",
-                Appointmeny = new DateTime(1998, 12, 19, 12, 00, 00),
+                Appointmeny = new DateTime(1998, 11, 19, 12, 00, 00),
+                StartTime = new TimeOnly(10,30),
+                EndTime = new TimeOnly(10,45),
                 Grade = "A",
                 Stages = new List<PatientModel.Stage>
                 {

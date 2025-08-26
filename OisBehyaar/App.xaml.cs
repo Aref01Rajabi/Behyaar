@@ -1,7 +1,9 @@
-﻿using OisBehyaar.Views;
+﻿using DataBase.Services;
+using OisBehyaar.Views;
 using Prism.Ioc;
 using Prism.Modularity;
 using System.Windows;
+using TabTimeLineModule.ViewModels;
 
 namespace OisBehyaar
 {
@@ -17,7 +19,7 @@ namespace OisBehyaar
 
         protected override void RegisterTypes(IContainerRegistry containerRegistry)
         {
-           
+            containerRegistry.RegisterSingleton<LoadPatientService>();
         }
 
         protected override void ConfigureModuleCatalog(IModuleCatalog moduleCatalog)
@@ -25,6 +27,7 @@ namespace OisBehyaar
             moduleCatalog.AddModule<TabTaskModule.TabTaskModuleModule>();
             moduleCatalog.AddModule<TabPatientModule.TabPatientModuleModule>();
             moduleCatalog.AddModule<DetailinfoModule.DetailinfoModuleModule>();
+            moduleCatalog.AddModule<TabTimeLineModule.TabTimeLineModuleModule>();
         }
     }
 }

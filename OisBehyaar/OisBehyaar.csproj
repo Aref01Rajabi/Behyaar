@@ -14,5 +14,6 @@
     <ProjectReference Include="..\DetailinfoModule\DetailinfoModule.csproj" />
     <ProjectReference Include="..\TabPatientModule\TabPatientModule.csproj" />
     <ProjectReference Include="..\TabTaskModule\TabTaskModule.csproj" />
+    <ProjectReference Include="..\TabTimeLineModule\TabTimeLineModule.csproj" />
   </ItemGroup>
 </Project>

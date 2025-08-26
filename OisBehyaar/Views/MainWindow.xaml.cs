@@ -4,6 +4,7 @@ using System.Windows;
 using Prism.Regions;
 using TabTaskModule.Views;
 using TabPatientModule.Views;
+using TabTimeLineModule.Views;
 
 namespace OisBehyaar.Views
 {
@@ -23,6 +24,7 @@ namespace OisBehyaar.Views
         {
             _regionManager.RequestNavigate("TabTaskRegion", nameof(TabTaskView));
             _regionManager.RequestNavigate("TabPatientRegion", nameof(TabPatientView));
+            _regionManager.RequestNavigate("TabTimeLineRegion", nameof(TabTimeLineView));
         }
     }
 }

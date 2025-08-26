@@ -74,7 +74,8 @@
                                 <StackPanel Margin="5">
                                     <DockPanel>
                                         <TextBlock VerticalAlignment="Center" Text="{Binding Task}" FontWeight="Bold" FontSize="12" Foreground="Black" Margin="5,3,5,0"/>
-                                        <TextBlock VerticalAlignment="Center" Text="{Binding FullName}" FontSize="9" Foreground="WhiteSmoke" Margin="5,3,5,0"/>
+                                        <TextBlock VerticalAlignment="Center" Text="{Binding FirstName}" FontSize="9" Foreground="WhiteSmoke" Margin="5,3,5,0"/>
+                                        <TextBlock VerticalAlignment="Center" Text="{Binding LastName}" FontSize="9" Foreground="WhiteSmoke" Margin="5,3,5,0"/>
                                         <TextBlock VerticalAlignment="Center" Text="{Binding Appointmeny}" FontSize="9" Foreground="WhiteSmoke" Margin="5,3,5,0"/>
                                     </DockPanel>
                                     <TextBlock Text="{Binding Description}" FontSize="9" Foreground="#F0D9C4" Margin="5,0"/>
