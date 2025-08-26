@@ -11,13 +11,29 @@ namespace DataBase.Services
 {
     public class LoadPatientService /*: ILoadPatient*/
     {
-        public PatientModel SelectedPatientDetailInfo { get; set; } 
+        public PatientModel SelectedPatientDetailInfo;
+
+        //public event Action<PatientModel> SelectedPatientChanged;
+
+        //public PatientModel SelectedPatientDetailInfo
+        //{
+        //    get => _selectedPatientDetailInfo;
+        //    set
+        //    {
+        //        if (_selectedPatientDetailInfo != value)
+        //        {
+        //            _selectedPatientDetailInfo = value;
+
+        //            SelectedPatientChanged?.Invoke(_selectedPatientDetailInfo);
+        //        }
+        //    }
+        //}
 
         public void SetSelectedPatientDetailInfo(PatientModel patient)
         {
             SelectedPatientDetailInfo = patient;
         }
-        public PatientModel GetSelectedPatientDetailInfo(PatientModel patient)
+        public PatientModel GetSelectedPatientDetailInfo()
         {
             return SelectedPatientDetailInfo;
         }

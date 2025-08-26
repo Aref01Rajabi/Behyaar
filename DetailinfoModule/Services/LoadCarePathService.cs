@@ -1,4 +1,5 @@
-﻿using DetailinfoModule.Interface;
+﻿using DataBase.Models;
+using DetailinfoModule.Interface;
 using DetailinfoModule.Models;
 using System;
 using System.Collections.Generic;

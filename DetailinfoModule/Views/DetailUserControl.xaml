@@ -102,15 +102,15 @@
                 </Image>
             </Border>
 
-            <Border CornerRadius="10" BorderBrush="#2596be" BorderThickness="2" Background="Transparent" Grid.Column="1" Padding="10" Margin="2.5,0">
+                <Border CornerRadius="10" BorderBrush="#2596be" BorderThickness="2" Background="Transparent" Grid.Column="1" Padding="10" Margin="2.5,0">
                 <StackPanel Orientation="Vertical">
-                    <StackPanel Orientation="Horizontal" Margin="0,5">
+                    <StackPanel Orientation="Horizontal" Margin="0,5" >
                         <TextBlock Text="Name:" FontWeight="Bold" Margin="0,0,5,0"/>
-                        <TextBlock Text="{Binding patient.Name}"/>
+                        <TextBlock Text="{Binding patient.FirstName}"/>
                     </StackPanel>
                     <StackPanel Orientation="Horizontal" Margin="0,5">
                         <TextBlock Text="Last Name:" FontWeight="Bold" Margin="0,0,5,0"/>
-                        <TextBlock Text="{Binding patient.Lname}"/>
+                        <TextBlock Text="{Binding patient.LastName}"/>
                     </StackPanel>
                     <StackPanel Orientation="Horizontal" Margin="0,5">
                         <TextBlock Text="Age:" FontWeight="Bold" Margin="0,0,5,0"/>

@@ -16,6 +16,9 @@
     <PackageReference Include="Telerik.UI.for.Wpf.60.Xaml" Version="2025.1.211" />
   </ItemGroup>
   <ItemGroup>
+    <ProjectReference Include="..\DataBase\DataBase.csproj" />
+  </ItemGroup>
+  <ItemGroup>
     <Resource Include="Avatar\no-profile-image.jpg" />
     <Resource Include="Icons\Follow_up.png" />
     <Resource Include="Icons\RadioTherapy.png" />

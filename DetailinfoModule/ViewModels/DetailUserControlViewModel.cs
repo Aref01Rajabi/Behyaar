@@ -1,6 +1,8 @@
-﻿using DetailinfoModule.Interface;
+﻿using DataBase.Models;
+using DetailinfoModule.Interface;
 using DetailinfoModule.Models;
 using DetailinfoModule.Services;
+using Microsoft.EntityFrameworkCore.Storage;
 using Prism.Commands;
 using Prism.Mvvm;
 using Prism.Regions;
@@ -8,6 +10,7 @@ using System;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
 using System.Linq;
+using DataBase.Services;
 
 namespace DetailinfoModule.ViewModels
 {
@@ -18,19 +21,18 @@ namespace DetailinfoModule.ViewModels
             public PatientModel patient { get; set; }
             public DelegateCommand<string> currentTask { get; set; }
             private readonly IRegionManager _regionManager;
-            private readonly ILoadPatient _loadPatient;
             private readonly ILoadCarePath _loadCarePath;
-
-            public DetailUserControlViewModel(IRegionManager regionManager, LoadPatientService loadPatient, LoadCarePathService loadCarePath)
+            private LoadPatientService loadPatientService { get; set; }
+            public DetailUserControlViewModel(IRegionManager regionManager, LoadPatientService loadPatient/*, LoadCarePathService loadCarePath*/)
             {
                 _regionManager = regionManager;
-                _loadPatient = loadPatient;
-                _loadCarePath = loadCarePath;
+                //_loadCarePath = loadCarePath;
                 currentTask = new DelegateCommand<string>(OnClick);
-
-                patient = _loadPatient.Load_Patient();
-                CarePath = _loadCarePath.Load_CarePath(patient);
-            }
+                loadPatientService = loadPatient;   
+                //loadPatient.SelectedPatientChanged += loadPatient.GetSelectedPatientDetailInfo;
+            //patient = loadPatientService.GetSelectedPatientDetailInfo(); 
+            //CarePath = _loadCarePath.Load_CarePath(patient);
+        }
 
             private void OnClick(string StepName)
             {

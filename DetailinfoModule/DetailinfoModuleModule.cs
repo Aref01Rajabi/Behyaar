@@ -1,4 +1,5 @@
-﻿using DetailinfoModule.Interface;
+﻿using DataBase.Services;
+using DetailinfoModule.Interface;
 using DetailinfoModule.Services;
 using DetailinfoModule.ViewModels;
 using DetailinfoModule.Views;
@@ -19,7 +20,7 @@ namespace DetailinfoModule
         public void RegisterTypes(IContainerRegistry containerRegistry)
         {
             containerRegistry.RegisterForNavigation<DetailUserControl>();
-            containerRegistry.Register<ILoadPatient, LoadPatientService>();
+            //containerRegistry.Register<ILoadPatient, LoadPatientService>();
             containerRegistry.Register<ILoadCarePath, LoadCarePathService>();
         }
     }

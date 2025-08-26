@@ -10,6 +10,6 @@ namespace DetailinfoModule.Interface
 {
     public interface ILoadCarePath
     {
-        ObservableCollection<TreatmentStepModel> Load_CarePath(PatientModel patient);
+        //ObservableCollection<TreatmentStepModel> Load_CarePath(PatientModel patient);
     }
 }
