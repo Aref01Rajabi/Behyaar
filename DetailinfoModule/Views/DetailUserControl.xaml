@@ -83,24 +83,21 @@
             </Grid.ColumnDefinitions>
 
             <Border BorderThickness="2"
-                BorderBrush="#2596be"
-                CornerRadius="10"
-                Background="Transparent"
-                Grid.Column="0"
-                Width="200"
-                Height="250"
-                Margin="0"
-                Padding="5"
-                ClipToBounds="True">
+                    BorderBrush="#2596be"
+                    CornerRadius="10"
+                    Background="Transparent"
+                    Grid.Column="0"
+                    MinWidth="100"
+                    MinHeight="150">
 
                 <Image Source="{Binding patient.PatientImage}"
-                   Stretch="UniformToFill"
-                   HorizontalAlignment="Center"
-                   VerticalAlignment="Center"
-                   Width="190"
-                   Height="240">
+                       Stretch="UniformToFill"
+                       HorizontalAlignment="Center"
+                       VerticalAlignment="Center"
+                       MaxHeight="240"
+                       MaxWidth="190">
                     <Image.Clip>
-                        <RectangleGeometry RadiusX="10" RadiusY="10" Rect="0,0,190,240"/>
+                        <RectangleGeometry RadiusX="9" RadiusY="9" Rect="0,0,190,240"/>
                     </Image.Clip>
                 </Image>
             </Border>
