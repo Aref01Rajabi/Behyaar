@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
+using System.ComponentModel;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -11,27 +12,13 @@ namespace DataBase.Services
 {
     public class LoadPatientService /*: ILoadPatient*/
     {
-        public PatientModel SelectedPatientDetailInfo;
+        public PatientModel SelectedPatientDetailInfo { get; set; } 
 
-        //public event Action<PatientModel> SelectedPatientChanged;
-
-        //public PatientModel SelectedPatientDetailInfo
-        //{
-        //    get => _selectedPatientDetailInfo;
-        //    set
-        //    {
-        //        if (_selectedPatientDetailInfo != value)
-        //        {
-        //            _selectedPatientDetailInfo = value;
-
-        //            SelectedPatientChanged?.Invoke(_selectedPatientDetailInfo);
-        //        }
-        //    }
-        //}
-
+        public event Action RefreshDetaiolUserControl;
         public void SetSelectedPatientDetailInfo(PatientModel patient)
         {
             SelectedPatientDetailInfo = patient;
+            RefreshDetaiolUserControl?.Invoke();
         }
         public PatientModel GetSelectedPatientDetailInfo()
         {
@@ -59,21 +46,21 @@ namespace DataBase.Services
                     PatientModel.Stage.RadioTherapy,
                     PatientModel.Stage.Follow_up
                 },
-                Description = "Description for treatment level..."
+                Description = "Description for treatment level... \n  level 5 of radio"
             },
             new PatientModel()
             {
                 Id = 2,
                 Task = "Radio Therapy Step 4",
-                FirstName = "Kian",
-                LastName = "Dadkhah1",
+                FirstName = "aref",
+                LastName = "rajabi",
                 Mobile = "09998887777",
-                Age = 45,
-                Gender = "Man",
+                Age = 18,
+                Gender = "woman",
                 Appointmeny = new DateTime(1998, 11, 19, 12, 00, 00),
                 StartTime = new TimeOnly(10,30),
                 EndTime = new TimeOnly(10,45),
-                Grade = "A",
+                Grade = "B",
                 Stages = new List<PatientModel.Stage>
                 {
                     PatientModel.Stage.Registery,

@@ -102,33 +102,33 @@
                 </Image>
             </Border>
 
-                <Border CornerRadius="10" BorderBrush="#2596be" BorderThickness="2" Background="Transparent" Grid.Column="1" Padding="10" Margin="2.5,0">
+            <Border CornerRadius="10" BorderBrush="#2596be" BorderThickness="2" Background="Transparent" Grid.Column="1" Padding="10" Margin="2.5,0">
                 <StackPanel Orientation="Vertical">
                     <StackPanel Orientation="Horizontal" Margin="0,5" >
                         <TextBlock Text="Name:" FontWeight="Bold" Margin="0,0,5,0"/>
-                        <TextBlock Text="{Binding patient.FirstName}"/>
+                        <TextBlock Text="{Binding Patient.FirstName}"/>
                     </StackPanel>
                     <StackPanel Orientation="Horizontal" Margin="0,5">
                         <TextBlock Text="Last Name:" FontWeight="Bold" Margin="0,0,5,0"/>
-                        <TextBlock Text="{Binding patient.LastName}"/>
+                        <TextBlock Text="{Binding Patient.LastName}"/>
                     </StackPanel>
                     <StackPanel Orientation="Horizontal" Margin="0,5">
                         <TextBlock Text="Age:" FontWeight="Bold" Margin="0,0,5,0"/>
-                        <TextBlock Text="{Binding patient.Age}"/>
+                        <TextBlock Text="{Binding Patient.Age}"/>
                     </StackPanel>
                     <StackPanel Orientation="Horizontal" Margin="0,5">
                         <TextBlock Text="Gender:" FontWeight="Bold" Margin="0,0,5,0"/>
-                        <TextBlock Text="{Binding patient.Gender}"/>
+                        <TextBlock Text="{Binding Patient.Gender}"/>
                     </StackPanel>
                 </StackPanel>
             </Border>
 
             <Border CornerRadius="10" BorderBrush="#2596be" BorderThickness="2"  Background="Transparent" Grid.Column="2" Padding="10" Margin="0">
-                <TextBlock Text="nothing" TextWrapping="Wrap"/>
+                <TextBlock Text="{Binding Patient.Description}" TextWrapping="Wrap"/>
             </Border>
         </Grid>
 
-        <Border CornerRadius="10" BorderBrush="#2596be" BorderThickness="2" Background="Transparent" Grid.Row="1" Margin="5,0,5,2.5" Padding="10">
+        <Border CornerRadius="10" BorderBrush="#2596be" BorderThickness="2" Background="Transparent" Grid.Row="1" Margin="5,0,0,2" Padding="10" HorizontalAlignment="Left" Width="262">
             <StackPanel>
                 <StackPanel Orientation="Horizontal" Margin="5">
                     <TextBlock Text="Treatment Type: " FontWeight="Bold"/>

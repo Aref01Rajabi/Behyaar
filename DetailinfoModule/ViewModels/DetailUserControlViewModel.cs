@@ -18,8 +18,13 @@ namespace DetailinfoModule.ViewModels
     {
 
             public ObservableCollection<TreatmentStepModel> CarePath { get; set; }
-            public PatientModel patient { get; set; }
-            public DelegateCommand<string> currentTask { get; set; }
+        private PatientModel _patient;
+        public PatientModel Patient
+        {
+            get => _patient;
+            set => SetProperty(ref _patient, value);
+        }
+        public DelegateCommand<string> currentTask { get; set; }
             private readonly IRegionManager _regionManager;
             private readonly ILoadCarePath _loadCarePath;
             private LoadPatientService loadPatientService { get; set; }
@@ -28,11 +33,19 @@ namespace DetailinfoModule.ViewModels
                 _regionManager = regionManager;
                 //_loadCarePath = loadCarePath;
                 currentTask = new DelegateCommand<string>(OnClick);
-                loadPatientService = loadPatient;   
-                //loadPatient.SelectedPatientChanged += loadPatient.GetSelectedPatientDetailInfo;
+                loadPatientService = loadPatient;
+                loadPatientService.RefreshDetaiolUserControl += RefreshPage;
             //patient = loadPatientService.GetSelectedPatientDetailInfo(); 
             //CarePath = _loadCarePath.Load_CarePath(patient);
-        }
+            }
+
+
+            private void RefreshPage()
+            {
+            Patient = loadPatientService.GetSelectedPatientDetailInfo();
+                 
+            }
+
 
             private void OnClick(string StepName)
             {
