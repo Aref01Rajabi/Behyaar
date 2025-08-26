@@ -4,17 +4,12 @@
              xmlns:local="clr-namespace:TabTaskModule.Views"
              xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
              xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-             mc:Ignorable="d" 
+             mc:Ignorable="d"
              d:DesignHeight="300" d:DesignWidth="300"
              xmlns:prism="http://prismlibrary.com/"
              prism:ViewModelLocator.AutoWireViewModel="True" 
-             xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
-             xmlns:locall="clr-namespace:TabTaskModule.ViewModels">
+             xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation">
 
-    <UserControl.Resources>
-        <locall:TabTaskViewViewModel x:Key="bind"/>
-    </UserControl.Resources>
-    
     <Grid>
         <Grid.RowDefinitions>
             <RowDefinition Height="45"/>
@@ -24,8 +19,8 @@
         <DockPanel Grid.Row="0">
             <DockPanel Margin="5 8">
                 <telerik:Label Content="Date:" telerik:StyleManager.Theme="Expression_Dark" VerticalAlignment="Center" HorizontalAlignment="Left" Margin="5 0 5 0" FontSize="11" />
-                <telerik:RadComboBox ItemsSource= "{Binding AvailableAppointmentDates, Source={StaticResource bind}}"
-                                     SelectedItem="{Binding SelectedDateTask, Mode=TwoWay, Source={StaticResource bind}}"
+                <telerik:RadComboBox ItemsSource= "{Binding AvailableAppointmentDates}"
+                                     SelectedItem="{Binding SelectedDateTask, Mode=TwoWay}"
                                      Name="TasksPageDateComboBox"
                                      Height="45"
                                      Width="120"
@@ -43,7 +38,7 @@
 
             <DockPanel>
                 <telerik:Label telerik:StyleManager.Theme="Expression_Dark" Content="Search:" FontSize="11"></telerik:Label>
-                <telerik:RadWatermarkTextBox Text="{Binding SearchTask, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, Source={StaticResource bind}}" Name="tbTasksSearch" telerik:StyleManager.Theme="Expression_Dark" FontSize="11" Height="26"  MinWidth="150" MaxWidth="520" Padding="1" HorizontalAlignment="Left"></telerik:RadWatermarkTextBox>
+                <telerik:RadWatermarkTextBox Text="{Binding SearchTask, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" Name="tbTasksSearch" telerik:StyleManager.Theme="Expression_Dark" FontSize="11" Height="26"  MinWidth="150" MaxWidth="520" Padding="1" HorizontalAlignment="Left"></telerik:RadWatermarkTextBox>
             </DockPanel>
         </DockPanel>
 
@@ -59,7 +54,7 @@
 
 
 
-            <telerik:RadListBox ItemsSource="{Binding AllPatients, Source={StaticResource bind}}"
+            <telerik:RadListBox ItemsSource="{Binding FilteredTasks}"
                                 SelectionMode="Extended"
                                 BorderThickness="3"
                                 Background="Transparent" 
@@ -79,7 +74,8 @@
                                 <StackPanel Margin="5">
                                     <DockPanel>
                                         <TextBlock VerticalAlignment="Center" Text="{Binding Task}" FontWeight="Bold" FontSize="12" Foreground="Black" Margin="5,3,5,0"/>
-                                        <TextBlock VerticalAlignment="Center" Text="{Binding FullName}" FontSize="9" Foreground="WhiteSmoke" Margin="5,3,5,0"/>
+                                        <TextBlock VerticalAlignment="Center" Text="{Binding FirstName}" FontSize="9" Foreground="WhiteSmoke" Margin="5,3,5,0"/>
+                                        <TextBlock VerticalAlignment="Center" Text="{Binding LastName}" FontSize="9" Foreground="WhiteSmoke" Margin="5,3,5,0"/>
                                         <TextBlock VerticalAlignment="Center" Text="{Binding Appointmeny}" FontSize="9" Foreground="WhiteSmoke" Margin="5,3,5,0"/>
                                     </DockPanel>
                                     <TextBlock Text="{Binding Description}" FontSize="9" Foreground="#F0D9C4" Margin="5,0"/>

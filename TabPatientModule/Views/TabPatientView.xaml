@@ -9,6 +9,7 @@
              xmlns:prism="http://prismlibrary.com/"
              prism:ViewModelLocator.AutoWireViewModel="True" 
              xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation">
+    
     <Grid>
         <Grid.RowDefinitions>
             <RowDefinition Height="45"/>
@@ -80,7 +81,10 @@
                             <DockPanel>
                                 <Image Source="D:\Others\Icons\person_480px.png" Width="35" Height="35" Margin="5"/>
                                 <StackPanel Margin="5">
-                                    <TextBlock Text="{Binding FullName}" FontWeight="Bold" FontSize="12" Foreground="Black" Margin="5,0"/>
+                                    <DockPanel>
+                                    <TextBlock Text="{Binding FirstName}" FontWeight="Bold" FontSize="12" Foreground="Black" Margin="2,0"/>
+                                    <TextBlock Text="{Binding LastName}" FontWeight="Bold" FontSize="12" Foreground="Black" Margin="2,0"/>
+                                    </DockPanel>
                                     <DockPanel>
                                         <TextBlock Text="{Binding Task}" FontSize="9" Foreground="WhiteSmoke" Margin="5,0"/>
                                         <TextBlock Text="{Binding Appointmeny}" FontSize="9" Foreground="WhiteSmoke" Margin="5,0"/>

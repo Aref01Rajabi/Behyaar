@@ -6,12 +6,17 @@
         Title="{Binding Title}"
         WindowStartupLocation="CenterScreen"
         xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
-        WindowState="Maximized">
+        WindowState="Maximized"
+        xmlns:i="http://schemas.microsoft.com/xaml/behaviors"
+        Loaded="Window_Loaded">
 
-    <Window.Resources>
-        <CollectionViewSource x:Key="ConnectionsView" Source="{Binding Connections}"/> 
-    </Window.Resources>
-
+    <!--<i:Interaction.Triggers>
+        <i:EventTrigger EventName="Loaded">
+            <prism:InvokeCommandAction Command="{Binding LoadedCommand}" />
+        </i:EventTrigger>
+    </i:Interaction.Triggers>-->
+    
+    
     <Border Background="#0d1e2b">
         <Grid>
             <Grid.RowDefinitions>
@@ -91,11 +96,7 @@
 
                     <telerik:RadTabItem Header="TimeLine" Width="70">
                         <ContentControl prism:RegionManager.RegionName="TabTimeLineRegion"></ContentControl>
-                        <!--<Grid Margin="1" Height="470" Width="490">
-                            <telerik:RadScheduleView AppointmentsSource="{Binding Appointmeny}">
-
-                            </telerik:RadScheduleView>
-                        </Grid>-->
+                        
                     </telerik:RadTabItem>
                 </telerik:RadTabControl>
 

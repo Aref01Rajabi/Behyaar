@@ -11,6 +11,7 @@
     <None Remove="Icons\Scan.png" />
   </ItemGroup>
   <ItemGroup>
+    <PackageReference Include="Microsoft.Xaml.Behaviors.Wpf" Version="1.1.135" />
     <PackageReference Include="Prism.Wpf" Version="8.1.97" />
     <PackageReference Include="Telerik.UI.for.Wpf.60.Xaml" Version="2025.1.211" />
   </ItemGroup>

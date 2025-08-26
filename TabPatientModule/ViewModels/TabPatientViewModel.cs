@@ -12,26 +12,10 @@ using System.Collections.ObjectModel;
 
 namespace TabPatientModule.ViewModels
 {
-    public class TabPatientViewViewModel : BindableBase
+    public class TabPatientViewModel : BindableBase
     {
         public ObservableCollection<DateTime> AvailableAppointmentDates { get; set; }
         public ObservableCollection<PatientModel> AllPatients { get; set; }
-
-
-        private readonly ILoadPatient _loadPatient;
-        public TabPatientViewViewModel(ILoadPatient loadPatient)
-        {
-            _loadPatient = loadPatient;
-            AllPatients = _loadPatient.LoadMethod();
-
-            AvailableAppointmentDates = new ObservableCollection<DateTime>(
-                AllPatients.Select(p => p.Appointmeny.Date)
-                          .Distinct()
-                          .OrderBy(d => d)
-            );
-
-            FilteredPatients = new ObservableCollection<PatientModel>(AllPatients);
-        }
 
 
         private DateTime? _selectedDatePatient;
@@ -63,6 +47,20 @@ namespace TabPatientModule.ViewModels
             set => SetProperty(ref _filteredPatients, value);
         }
 
+        public TabPatientViewModel()
+        {
+            AllPatients = DataBase.Services.LoadPatientService.Patients;
+
+            AvailableAppointmentDates = new ObservableCollection<DateTime>(
+                AllPatients.Select(p => p.Appointmeny.Date)
+                          .Distinct()
+                          .OrderBy(d => d)
+            );
+
+            FilteredPatients = new ObservableCollection<PatientModel>(AllPatients);
+        }
+
+
         public void ApplyFiltersForPatients()
         {
             var filtered = AllPatients.AsEnumerable();
@@ -74,7 +72,7 @@ namespace TabPatientModule.ViewModels
 
             if (!string.IsNullOrWhiteSpace(SearchPatient))
             {
-                filtered = filtered.Where(p => p.FullName.Contains(SearchPatient, StringComparison.OrdinalIgnoreCase));
+                filtered = filtered.Where(p => p.FirstName.Contains(SearchPatient, StringComparison.OrdinalIgnoreCase));
             }
 
             FilteredPatients = new ObservableCollection<PatientModel>(filtered);
