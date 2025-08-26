@@ -16,10 +16,22 @@ namespace TabTaskModule.ViewModels
     {
         public ObservableCollection<DateTime> AvailableAppointmentDates { get; set; }
         public ObservableCollection<PatientModel> AllPatients { get; set; }
+        public LoadPatientService LoadPatientService { get; set; }
+
+        public DelegateCommand SelectedItemChangedCommand { get; set; }
+
+        private void SendPatienDeltialInfoToDB()
+        {
+            LoadPatientService.SetSelectedPatientDetailInfo(SelectedPatient);
+        }
 
 
-
-
+        private PatientModel _selectedPatient;
+        public PatientModel SelectedPatient
+        {
+            get { return _selectedPatient; }
+            set { SetProperty(ref _selectedPatient, value); }
+        }
         private DateTime? _selectedDateTask;
         public DateTime? SelectedDateTask
         {
@@ -52,12 +64,8 @@ namespace TabTaskModule.ViewModels
         }
 
 
-        //private readonly ILoadPatient _loadPatient;
-        public TabTaskViewModel(/*ILoadPatient loadPatient*/)
+        public TabTaskViewModel(LoadPatientService loadPatientService)
         {
-            //_loadPatient = loadPatient;
-            //AllPatients = _loadPatient.LoadMethod();
-
             AllPatients = DataBase.Services.LoadPatientService.Patients;
 
             AvailableAppointmentDates = new ObservableCollection<DateTime>(
@@ -67,6 +75,8 @@ namespace TabTaskModule.ViewModels
             );
 
             FilteredTasks = new ObservableCollection<PatientModel>(AllPatients);
+            LoadPatientService = loadPatientService;
+            SelectedItemChangedCommand = new DelegateCommand(SendPatienDeltialInfoToDB);
         }
 
         public void ApplyFiltersForTasks()

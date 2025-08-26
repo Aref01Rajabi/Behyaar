@@ -11,6 +11,16 @@ namespace DataBase.Services
 {
     public class LoadPatientService /*: ILoadPatient*/
     {
+        public PatientModel SelectedPatientDetailInfo { get; set; } 
+
+        public void SetSelectedPatientDetailInfo(PatientModel patient)
+        {
+            SelectedPatientDetailInfo = patient;
+        }
+        public PatientModel GetSelectedPatientDetailInfo(PatientModel patient)
+        {
+            return SelectedPatientDetailInfo;
+        }
         public static ObservableCollection<PatientModel> Patients = new ObservableCollection<PatientModel>
         {
             new PatientModel()
