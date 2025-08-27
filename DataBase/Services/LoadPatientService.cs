@@ -44,7 +44,13 @@ namespace DataBase.Services
                     PatientModel.Stage.Registery,
                     PatientModel.Stage.Scan,
                     PatientModel.Stage.RadioTherapy,
-                    PatientModel.Stage.Follow_up
+                    PatientModel.Stage.RadioTherapy,
+                    PatientModel.Stage.RadioTherapy,
+                    PatientModel.Stage.RadioTherapy,
+                    PatientModel.Stage.RadioTherapy,
+                    PatientModel.Stage.RadioTherapy,
+                    PatientModel.Stage.RadioTherapy,
+                    PatientModel.Stage.RadioTherapy,
                 },
                 Description = "Description for treatment level... \n  level 5 of radio"
             },
@@ -57,6 +63,7 @@ namespace DataBase.Services
                 Mobile = "09998887777",
                 Age = 18,
                 Gender = "woman",
+                PatientImage = @"../Avatar/no-profile-image.jpg",
                 Appointmeny = new DateTime(1998, 11, 19, 12, 00, 00),
                 StartTime = new TimeOnly(10,30),
                 EndTime = new TimeOnly(10,45),
@@ -69,7 +76,514 @@ namespace DataBase.Services
                     PatientModel.Stage.Follow_up
                 },
                 Description = "Description for treatment level..."
-            }
+            },
+                        new PatientModel()
+            {
+                Id = 2,
+                Task = "Radio Therapy Step 4",
+                FirstName = "aref",
+                LastName = "rajabi",
+                Mobile = "09998887777",
+                Age = 18,
+                Gender = "woman",
+                PatientImage = @"../Avatar/no-profile-image.jpg",
+                Appointmeny = new DateTime(1998, 11, 19, 12, 00, 00),
+                StartTime = new TimeOnly(10,30),
+                EndTime = new TimeOnly(10,45),
+                Grade = "B",
+                Stages = new List<PatientModel.Stage>
+                {
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Follow_up
+                },
+                Description = "Description for treatment level..."
+            },            new PatientModel()
+            {
+                Id = 2,
+                Task = "Radio Therapy Step 4",
+                FirstName = "aref",
+                LastName = "rajabi",
+                Mobile = "09998887777",
+                Age = 18,
+                Gender = "woman",
+                PatientImage = @"../Avatar/no-profile-image.jpg",
+                Appointmeny = new DateTime(1998, 11, 19, 12, 00, 00),
+                StartTime = new TimeOnly(10,30),
+                EndTime = new TimeOnly(10,45),
+                Grade = "B",
+                Stages = new List<PatientModel.Stage>
+                {
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Follow_up
+                },
+                Description = "Description for treatment level..."
+            },            new PatientModel()
+            {
+                Id = 2,
+                Task = "Radio Therapy Step 4",
+                FirstName = "aref",
+                LastName = "rajabi",
+                Mobile = "09998887777",
+                Age = 18,
+                Gender = "woman",
+                PatientImage = @"../Avatar/no-profile-image.jpg",
+                Appointmeny = new DateTime(1998, 11, 19, 12, 00, 00),
+                StartTime = new TimeOnly(10,30),
+                EndTime = new TimeOnly(10,45),
+                Grade = "B",
+                Stages = new List<PatientModel.Stage>
+                {
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Follow_up
+                },
+                Description = "Description for treatment level..."
+            },            new PatientModel()
+            {
+                Id = 2,
+                Task = "Radio Therapy Step 4",
+                FirstName = "aref",
+                LastName = "rajabi",
+                Mobile = "09998887777",
+                Age = 18,
+                Gender = "woman",
+                PatientImage = @"../Avatar/no-profile-image.jpg",
+                Appointmeny = new DateTime(1998, 11, 19, 12, 00, 00),
+                StartTime = new TimeOnly(10,30),
+                EndTime = new TimeOnly(10,45),
+                Grade = "B",
+                Stages = new List<PatientModel.Stage>
+                {
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Follow_up
+                },
+                Description = "Description for treatment level..."
+            },            new PatientModel()
+            {
+                Id = 2,
+                Task = "Radio Therapy Step 4",
+                FirstName = "aref",
+                LastName = "rajabi",
+                Mobile = "09998887777",
+                Age = 18,
+                Gender = "woman",
+                PatientImage = @"../Avatar/no-profile-image.jpg",
+                Appointmeny = new DateTime(1998, 11, 19, 12, 00, 00),
+                StartTime = new TimeOnly(10,30),
+                EndTime = new TimeOnly(10,45),
+                Grade = "B",
+                Stages = new List<PatientModel.Stage>
+                {
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Follow_up
+                },
+                Description = "Description for treatment level..."
+            },            new PatientModel()
+            {
+                Id = 2,
+                Task = "Radio Therapy Step 4",
+                FirstName = "aref",
+                LastName = "rajabi",
+                Mobile = "09998887777",
+                Age = 18,
+                Gender = "woman",
+                PatientImage = @"../Avatar/no-profile-image.jpg",
+                Appointmeny = new DateTime(1998, 11, 19, 12, 00, 00),
+                StartTime = new TimeOnly(10,30),
+                EndTime = new TimeOnly(10,45),
+                Grade = "B",
+                Stages = new List<PatientModel.Stage>
+                {
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Follow_up
+                },
+                Description = "Description for treatment level..."
+            },            new PatientModel()
+            {
+                Id = 2,
+                Task = "Radio Therapy Step 4",
+                FirstName = "aref",
+                LastName = "rajabi",
+                Mobile = "09998887777",
+                Age = 18,
+                Gender = "woman",
+                PatientImage = @"../Avatar/no-profile-image.jpg",
+                Appointmeny = new DateTime(1998, 11, 19, 12, 00, 00),
+                StartTime = new TimeOnly(10,30),
+                EndTime = new TimeOnly(10,45),
+                Grade = "B",
+                Stages = new List<PatientModel.Stage>
+                {
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Follow_up
+                },
+                Description = "Description for treatment level..."
+            },            new PatientModel()
+            {
+                Id = 2,
+                Task = "Radio Therapy Step 4",
+                FirstName = "aref",
+                LastName = "rajabi",
+                Mobile = "09998887777",
+                Age = 18,
+                Gender = "woman",
+                PatientImage = @"../Avatar/no-profile-image.jpg",
+                Appointmeny = new DateTime(1998, 11, 19, 12, 00, 00),
+                StartTime = new TimeOnly(10,30),
+                EndTime = new TimeOnly(10,45),
+                Grade = "B",
+                Stages = new List<PatientModel.Stage>
+                {
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Follow_up
+                },
+                Description = "Description for treatment level..."
+            },            new PatientModel()
+            {
+                Id = 2,
+                Task = "Radio Therapy Step 4",
+                FirstName = "aref",
+                LastName = "rajabi",
+                Mobile = "09998887777",
+                Age = 18,
+                Gender = "woman",
+                PatientImage = @"../Avatar/no-profile-image.jpg",
+                Appointmeny = new DateTime(1998, 11, 19, 12, 00, 00),
+                StartTime = new TimeOnly(10,30),
+                EndTime = new TimeOnly(10,45),
+                Grade = "B",
+                Stages = new List<PatientModel.Stage>
+                {
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Follow_up
+                },
+                Description = "Description for treatment level..."
+            },            new PatientModel()
+            {
+                Id = 2,
+                Task = "Radio Therapy Step 4",
+                FirstName = "aref",
+                LastName = "rajabi",
+                Mobile = "09998887777",
+                Age = 18,
+                Gender = "woman",
+                PatientImage = @"../Avatar/no-profile-image.jpg",
+                Appointmeny = new DateTime(1998, 11, 19, 12, 00, 00),
+                StartTime = new TimeOnly(10,30),
+                EndTime = new TimeOnly(10,45),
+                Grade = "B",
+                Stages = new List<PatientModel.Stage>
+                {
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Follow_up
+                },
+                Description = "Description for treatment level..."
+            },            new PatientModel()
+            {
+                Id = 2,
+                Task = "Radio Therapy Step 4",
+                FirstName = "aref",
+                LastName = "rajabi",
+                Mobile = "09998887777",
+                Age = 18,
+                Gender = "woman",
+                PatientImage = @"../Avatar/no-profile-image.jpg",
+                Appointmeny = new DateTime(1998, 11, 19, 12, 00, 00),
+                StartTime = new TimeOnly(10,30),
+                EndTime = new TimeOnly(10,45),
+                Grade = "B",
+                Stages = new List<PatientModel.Stage>
+                {
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Follow_up
+                },
+                Description = "Description for treatment level..."
+            },            new PatientModel()
+            {
+                Id = 2,
+                Task = "Radio Therapy Step 4",
+                FirstName = "aref",
+                LastName = "rajabi",
+                Mobile = "09998887777",
+                Age = 18,
+                Gender = "woman",
+                PatientImage = @"../Avatar/no-profile-image.jpg",
+                Appointmeny = new DateTime(1998, 11, 19, 12, 00, 00),
+                StartTime = new TimeOnly(10,30),
+                EndTime = new TimeOnly(10,45),
+                Grade = "B",
+                Stages = new List<PatientModel.Stage>
+                {
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Follow_up
+                },
+                Description = "Description for treatment level..."
+            },            new PatientModel()
+            {
+                Id = 2,
+                Task = "Radio Therapy Step 4",
+                FirstName = "aref",
+                LastName = "rajabi",
+                Mobile = "09998887777",
+                Age = 18,
+                Gender = "woman",
+                PatientImage = @"../Avatar/no-profile-image.jpg",
+                Appointmeny = new DateTime(1998, 11, 19, 12, 00, 00),
+                StartTime = new TimeOnly(10,30),
+                EndTime = new TimeOnly(10,45),
+                Grade = "B",
+                Stages = new List<PatientModel.Stage>
+                {
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Follow_up
+                },
+                Description = "Description for treatment level..."
+            },            new PatientModel()
+            {
+                Id = 2,
+                Task = "Radio Therapy Step 4",
+                FirstName = "aref",
+                LastName = "rajabi",
+                Mobile = "09998887777",
+                Age = 18,
+                Gender = "woman",
+                PatientImage = @"../Avatar/no-profile-image.jpg",
+                Appointmeny = new DateTime(1998, 11, 19, 12, 00, 00),
+                StartTime = new TimeOnly(10,30),
+                EndTime = new TimeOnly(10,45),
+                Grade = "B",
+                Stages = new List<PatientModel.Stage>
+                {
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Follow_up
+                },
+                Description = "Description for treatment level..."
+            },            new PatientModel()
+            {
+                Id = 2,
+                Task = "Radio Therapy Step 4",
+                FirstName = "aref",
+                LastName = "rajabi",
+                Mobile = "09998887777",
+                Age = 18,
+                Gender = "woman",
+                PatientImage = @"../Avatar/no-profile-image.jpg",
+                Appointmeny = new DateTime(1998, 11, 19, 12, 00, 00),
+                StartTime = new TimeOnly(10,30),
+                EndTime = new TimeOnly(10,45),
+                Grade = "B",
+                Stages = new List<PatientModel.Stage>
+                {
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Follow_up
+                },
+                Description = "Description for treatment level..."
+            },            new PatientModel()
+            {
+                Id = 2,
+                Task = "Radio Therapy Step 4",
+                FirstName = "aref",
+                LastName = "rajabi",
+                Mobile = "09998887777",
+                Age = 18,
+                Gender = "woman",
+                PatientImage = @"../Avatar/no-profile-image.jpg",
+                Appointmeny = new DateTime(1998, 11, 19, 12, 00, 00),
+                StartTime = new TimeOnly(10,30),
+                EndTime = new TimeOnly(10,45),
+                Grade = "B",
+                Stages = new List<PatientModel.Stage>
+                {
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Follow_up
+                },
+                Description = "Description for treatment level..."
+            },            new PatientModel()
+            {
+                Id = 2,
+                Task = "Radio Therapy Step 4",
+                FirstName = "aref",
+                LastName = "rajabi",
+                Mobile = "09998887777",
+                Age = 18,
+                Gender = "woman",
+                PatientImage = @"../Avatar/no-profile-image.jpg",
+                Appointmeny = new DateTime(1998, 11, 19, 12, 00, 00),
+                StartTime = new TimeOnly(10,30),
+                EndTime = new TimeOnly(10,45),
+                Grade = "B",
+                Stages = new List<PatientModel.Stage>
+                {
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Follow_up
+                },
+                Description = "Description for treatment level..."
+            },            new PatientModel()
+            {
+                Id = 2,
+                Task = "Radio Therapy Step 4",
+                FirstName = "aref",
+                LastName = "rajabi",
+                Mobile = "09998887777",
+                Age = 18,
+                Gender = "woman",
+                PatientImage = @"../Avatar/no-profile-image.jpg",
+                Appointmeny = new DateTime(1998, 11, 19, 12, 00, 00),
+                StartTime = new TimeOnly(10,30),
+                EndTime = new TimeOnly(10,45),
+                Grade = "B",
+                Stages = new List<PatientModel.Stage>
+                {
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Follow_up
+                },
+                Description = "Description for treatment level..."
+            },            new PatientModel()
+            {
+                Id = 2,
+                Task = "Radio Therapy Step 4",
+                FirstName = "afdsa",
+                LastName = "fdafda",
+                Mobile = "09998887777",
+                Age = 33,
+                Gender = "woman",
+                PatientImage = @"../Avatar/no-profile-image.jpg",
+                Appointmeny = new DateTime(2030, 11, 19, 12, 00, 00),
+                StartTime = new TimeOnly(10,30),
+                EndTime = new TimeOnly(10,45),
+                Grade = "B",
+                Stages = new List<PatientModel.Stage>
+                {
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Follow_up
+                },
+                Description = "Description for treatment level..."
+            },            new PatientModel()
+            {
+                Id = 2,
+                Task = "Radio Therapy Step 4",
+                FirstName = "fdafdsa",
+                LastName = "fghhh",
+                Mobile = "09998887777",
+                Age = 18,
+                Gender = "woman",
+                PatientImage = @"../Avatar/no-profile-image.jpg",
+                Appointmeny = new DateTime(2000, 11, 19, 12, 00, 00),
+                StartTime = new TimeOnly(10,30),
+                EndTime = new TimeOnly(10,45),
+                Grade = "B",
+                Stages = new List<PatientModel.Stage>
+                {
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Follow_up
+                },
+                Description = "Description for treatment level..."
+            },            new PatientModel()
+            {
+                Id = 2,
+                Task = "Radio Therapy Step 4",
+                FirstName = "fhhtr",
+                LastName = "eeeee",
+                Mobile = "09998887777",
+                Age = 43,
+                Gender = "woman",
+                PatientImage = @"../Avatar/no-profile-image.jpg",
+                Appointmeny = new DateTime(2020, 11, 19, 12, 00, 00),
+                StartTime = new TimeOnly(10,30),
+                EndTime = new TimeOnly(10,45),
+                Grade = "B",
+                Stages = new List<PatientModel.Stage>
+                {
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Follow_up
+                },
+                Description = "Description for treatment level..."
+            },            new PatientModel()
+            {
+                Id = 2,
+                Task = "Radio Therapy Step 4",
+                FirstName = "aref",
+                LastName = "rajabi",
+                Mobile = "09998887777",
+                Age = 18,
+                Gender = "woman",
+                PatientImage = @"../Avatar/no-profile-image.jpg",
+                Appointmeny = new DateTime(1998, 11, 19, 12, 00, 00),
+                StartTime = new TimeOnly(10,30),
+                EndTime = new TimeOnly(10,45),
+                Grade = "B",
+                Stages = new List<PatientModel.Stage>
+                {
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Follow_up
+                },
+                Description = "Description for treatment level..."
+            },            new PatientModel()
+            {
+                Id = 2,
+                Task = "Radio Therapy Step 4",
+                FirstName = "aref",
+                LastName = "rajabi",
+                Mobile = "09998887777",
+                Age = 18,
+                Gender = "woman",
+                PatientImage = @"../Avatar/no-profile-image.jpg",
+                Appointmeny = new DateTime(1998, 11, 19, 12, 00, 00),
+                StartTime = new TimeOnly(10,30),
+                EndTime = new TimeOnly(10,45),
+                Grade = "B",
+                Stages = new List<PatientModel.Stage>
+                {
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Follow_up
+                },
+                Description = "Description for treatment level..."
+            },
         };
     }
 }

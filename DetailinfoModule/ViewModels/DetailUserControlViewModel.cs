@@ -1,7 +1,6 @@
-﻿using DataBase.Models;
-using DetailinfoModule.Interface;
-using DetailinfoModule.Models;
-using DetailinfoModule.Services;
+﻿using DataBase.Interfaces;
+using DataBase.Models;
+using DataBase.Services;
 using Microsoft.EntityFrameworkCore.Storage;
 using Prism.Commands;
 using Prism.Mvvm;
@@ -10,14 +9,18 @@ using System;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
 using System.Linq;
-using DataBase.Services;
 
 namespace DetailinfoModule.ViewModels
 {
     public class DetailUserControlViewModel : BindableBase
     {
 
-            public ObservableCollection<TreatmentStepModel> CarePath { get; set; }
+        private ObservableCollection<TreatmentStepModel> _carePath;
+        public ObservableCollection<TreatmentStepModel> CarePath
+        {
+            get { return _carePath; }
+            set => SetProperty(ref _carePath, value);
+        }
         private PatientModel _patient;
         public PatientModel Patient
         {
@@ -26,25 +29,25 @@ namespace DetailinfoModule.ViewModels
         }
         public DelegateCommand<string> currentTask { get; set; }
             private readonly IRegionManager _regionManager;
-            private readonly ILoadCarePath _loadCarePath;
+            private readonly ILoadCarePathService _loadCarePath;
             private LoadPatientService loadPatientService { get; set; }
-            public DetailUserControlViewModel(IRegionManager regionManager, LoadPatientService loadPatient/*, LoadCarePathService loadCarePath*/)
+            public DetailUserControlViewModel(IRegionManager regionManager, LoadPatientService loadPatient, ILoadCarePathService loadCarePath)
             {
                 _regionManager = regionManager;
-                //_loadCarePath = loadCarePath;
-                currentTask = new DelegateCommand<string>(OnClick);
+            _loadCarePath = loadCarePath;
+            currentTask = new DelegateCommand<string>(OnClick);
                 loadPatientService = loadPatient;
                 loadPatientService.RefreshDetaiolUserControl += RefreshPage;
-            //patient = loadPatientService.GetSelectedPatientDetailInfo(); 
-            //CarePath = _loadCarePath.Load_CarePath(patient);
-            }
+            Patient = loadPatientService.GetSelectedPatientDetailInfo();
+            
+        }
 
-
+          
             private void RefreshPage()
             {
             Patient = loadPatientService.GetSelectedPatientDetailInfo();
-                 
-            }
+            CarePath = _loadCarePath.Load_CarePath(Patient);
+        }
 
 
             private void OnClick(string StepName)

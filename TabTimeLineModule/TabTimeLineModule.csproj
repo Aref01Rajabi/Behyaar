@@ -7,7 +7,4 @@
     <PackageReference Include="Prism.Wpf" Version="8.1.97" />
     <PackageReference Include="Telerik.UI.for.Wpf.60.Xaml" Version="2025.1.211" />
   </ItemGroup>
-  <ItemGroup>
-    <ProjectReference Include="..\DataBase\DataBase.csproj" />
-  </ItemGroup>
 </Project>

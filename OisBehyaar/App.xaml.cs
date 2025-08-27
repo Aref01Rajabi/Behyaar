@@ -1,4 +1,5 @@
-﻿using DataBase.Services;
+﻿using DataBase.Interfaces;
+using DataBase.Services;
 using OisBehyaar.Views;
 using Prism.Ioc;
 using Prism.Modularity;
@@ -20,6 +21,7 @@ namespace OisBehyaar
         protected override void RegisterTypes(IContainerRegistry containerRegistry)
         {
             containerRegistry.RegisterSingleton<LoadPatientService>();
+            containerRegistry.Register<ILoadCarePathService,  LoadCarePathService>();
         }
 
         protected override void ConfigureModuleCatalog(IModuleCatalog moduleCatalog)
