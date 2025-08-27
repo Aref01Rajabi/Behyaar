@@ -9,11 +9,13 @@ using Prism.Mvvm;
 using DataBase.Models;
 using DataBase.Services;
 using DataBase.Interfaces;
+using System.Windows.Media;
 
 namespace TabTaskModule.ViewModels
 {
     public class TabTaskViewModel : BindableBase
     {
+
         public ObservableCollection<DateTime> AvailableAppointmentDates { get; }
         public ObservableCollection<PatientModel> AllPatients { get; set; }
         public LoadPatientService LoadPatientService { get; set; }
@@ -66,7 +68,7 @@ namespace TabTaskModule.ViewModels
         }
 
 
-        public TabTaskViewModel(LoadPatientService loadPatientService)
+        public TabTaskViewModel(LoadPatientService loadPatientService,LoadCarePathService loadCarePathService)
         {
             AllPatients = DataBase.Services.LoadPatientService.Patients;
 
@@ -79,7 +81,13 @@ namespace TabTaskModule.ViewModels
             FilteredTasks = new ObservableCollection<PatientModel>(AllPatients);
             LoadPatientService = loadPatientService;
             SelectedItemChangedCommand = new DelegateCommand(SendPatienDeltialInfoToDB);
+ 
         }
+
+
+
+
+
 
         public void ApplyFiltersForTasks()
         {
