@@ -8,9 +8,11 @@
              d:DesignHeight="300" d:DesignWidth="300"
              xmlns:prism="http://prismlibrary.com/"
              prism:ViewModelLocator.AutoWireViewModel="True" 
-             xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation">
-    
-    <Grid>
+             xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+             xmlns:i="http://schemas.microsoft.com/xaml/behaviors">
+
+
+        <Grid>
         <Grid.RowDefinitions>
             <RowDefinition Height="45"/>
             <RowDefinition Height="*"/>
@@ -22,12 +24,20 @@
                 <telerik:RadComboBox ItemsSource="{Binding AvailableAppointmentDates}"
                                      SelectedItem="{Binding SelectedDatePatient, Mode=TwoWay}"
                                      Name="PatientsPageDateComboBox"
+                                     ClearSelectionButtonVisibility="Visible"
+                                     EmptyText="All"
                                      Height="45"
                                      Width=" 120"
                                      FontSize="11" 
                                      telerik:StyleManager.Theme="Expression_Dark"
                                      Margin="0 7"
                                      VerticalAlignment="Center">
+
+
+                    <telerik:RadComboBox.ClearSelectionButtonContent>
+                        <TextBlock TextAlignment="Left" Text="All" HorizontalAlignment="Left" Height="12" Width="110" FontSize="10" Padding="0" />
+                    </telerik:RadComboBox.ClearSelectionButtonContent>
+
                     <telerik:RadComboBox.ItemTemplate>
                         <DataTemplate>
                             <TextBlock Text="{Binding StringFormat='{}{0:yyyy/MM/dd}'}"/>
@@ -62,6 +72,7 @@
             </Grid.RowDefinitions>
 
             <telerik:RadListBox ItemsSource="{Binding FilteredPatients}"
+                                SelectedItem="{Binding SelectedPatient, Mode=TwoWay}"
                                 SelectionMode="Extended"
                                 BorderThickness="3"
                                 Background="Transparent" 
@@ -74,6 +85,12 @@
                                 Grid.Column="0"
                                 Grid.Row="0">
 
+
+                <i:Interaction.Triggers>
+                    <i:EventTrigger EventName="SelectionChanged">
+                        <i:InvokeCommandAction Command="{Binding SelectedItemChangedCommand}" />
+                    </i:EventTrigger>
+                </i:Interaction.Triggers>
 
                 <telerik:RadListBox.ItemTemplate >
                     <DataTemplate>

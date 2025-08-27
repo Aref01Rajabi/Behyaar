@@ -10,7 +10,6 @@
              prism:ViewModelLocator.AutoWireViewModel="True" 
              xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
              xmlns:i="http://schemas.microsoft.com/xaml/behaviors">
-
     <Grid>
         <Grid.RowDefinitions>
             <RowDefinition Height="45"/>
@@ -20,8 +19,11 @@
         <DockPanel Grid.Row="0">
             <DockPanel Margin="5 8">
                 <telerik:Label Content="Date:" telerik:StyleManager.Theme="Expression_Dark" VerticalAlignment="Center" HorizontalAlignment="Left" Margin="5 0 5 0" FontSize="11" />
-                <telerik:RadComboBox ItemsSource= "{Binding AvailableAppointmentDates}"
-                                     SelectedItem="{Binding SelectedDateTask, Mode=TwoWay}"
+                <telerik:RadComboBox SelectedItem="{Binding SelectedDateTask,Mode=TwoWay}"
+                                     ItemsSource="{Binding AvailableAppointmentDates}"
+                                     ClearSelectionButtonVisibility="Visible"
+                                     EmptyText="All"
+                                     HorizontalAlignment="Left"
                                      Name="TasksPageDateComboBox"
                                      Height="45"
                                      Width="120"
@@ -29,7 +31,12 @@
                                      telerik:StyleManager.Theme="Expression_Dark"
                                      Margin="0 7"
                                      VerticalAlignment="Center">
-                    <telerik:RadComboBox.ItemTemplate>
+                    
+                    <telerik:RadComboBox.ClearSelectionButtonContent>
+                        <TextBlock TextAlignment="Left" Text="All" HorizontalAlignment="Left" Height="12" Width="110" FontSize="10" Padding="0" />
+                    </telerik:RadComboBox.ClearSelectionButtonContent>
+
+                <telerik:RadComboBox.ItemTemplate>
                         <DataTemplate>
                             <TextBlock Text="{Binding StringFormat='{}{0:yyyy/MM/dd}'}"/>
                         </DataTemplate>

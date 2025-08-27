@@ -7,16 +7,14 @@
         WindowStartupLocation="CenterScreen"
         xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
         WindowState="Maximized"
-        xmlns:i="http://schemas.microsoft.com/xaml/behaviors"
-        Loaded="Window_Loaded">
+        xmlns:i="http://schemas.microsoft.com/xaml/behaviors">
 
-    <!--<i:Interaction.Triggers>
+    <i:Interaction.Triggers>
         <i:EventTrigger EventName="Loaded">
-            <prism:InvokeCommandAction Command="{Binding LoadedCommand}" />
+            <i:InvokeCommandAction Command="{Binding WindowLoadedCommand}" />
         </i:EventTrigger>
-    </i:Interaction.Triggers>-->
-    
-    
+    </i:Interaction.Triggers>
+
     <Border Background="#0d1e2b">
         <Grid>
             <Grid.RowDefinitions>
@@ -65,10 +63,6 @@
                     </telerik:RadMenuItem>
                 </telerik:RadMenu>
             </Grid>
-
-
-
-
 
 
 

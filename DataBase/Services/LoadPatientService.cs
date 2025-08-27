@@ -24,6 +24,7 @@ namespace DataBase.Services
         {
             return SelectedPatientDetailInfo;
         }
+
         public static ObservableCollection<PatientModel> Patients = new ObservableCollection<PatientModel>
         {
             new PatientModel()
