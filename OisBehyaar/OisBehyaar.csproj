@@ -10,7 +10,6 @@
     <PackageReference Include="Telerik.UI.for.Wpf.60.Xaml" Version="2025.1.211" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\DataBase\DataBase.csproj" />
     <ProjectReference Include="..\DetailinfoModule\DetailinfoModule.csproj" />
     <ProjectReference Include="..\TabPatientModule\TabPatientModule.csproj" />
     <ProjectReference Include="..\TabTaskModule\TabTaskModule.csproj" />

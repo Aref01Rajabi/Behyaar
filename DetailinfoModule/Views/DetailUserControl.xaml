@@ -70,14 +70,14 @@
 
     <Grid Background="Transparent" Margin="10,5,5,10">
         <Grid.RowDefinitions>
-            <RowDefinition Height="Auto"/>
-            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="250"/>
             <RowDefinition Height="*"/>
+            <RowDefinition Height="1.2*"/>
         </Grid.RowDefinitions>
 
         <Grid Grid.Row="0" Margin="5,2.5">
             <Grid.ColumnDefinitions>
-                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="194"/>
                 <ColumnDefinition Width="*"/>
                 <ColumnDefinition Width="*"/>
             </Grid.ColumnDefinitions>
@@ -87,15 +87,10 @@
                     CornerRadius="10"
                     Background="Transparent"
                     Grid.Column="0"
-                    MinWidth="100"
-                    MinHeight="150">
-
-                <Image Source="{Binding patient.PatientImage}"
-                       Stretch="UniformToFill"
-                       HorizontalAlignment="Center"
-                       VerticalAlignment="Center"
-                       MaxHeight="240"
-                       MaxWidth="190">
+                    MinWidth="150"
+                    MinHeight="200">
+                <Image Source="{Binding Patient.PatientImage}"
+                       Stretch="UniformToFill">
                     <Image.Clip>
                         <RectangleGeometry RadiusX="9" RadiusY="9" Rect="0,0,190,240"/>
                     </Image.Clip>
@@ -128,7 +123,7 @@
             </Border>
         </Grid>
 
-        <Border CornerRadius="10" BorderBrush="#2596be" BorderThickness="2" Background="Transparent" Grid.Row="1" Margin="5,0,0,2" Padding="10" HorizontalAlignment="Left" Width="262">
+        <Border CornerRadius="10" BorderBrush="#2596be" BorderThickness="2" Background="Transparent" Grid.Row="1" Margin="5,0,0,2" Padding="10">
             <StackPanel>
                 <StackPanel Orientation="Horizontal" Margin="5">
                     <TextBlock Text="Treatment Type: " FontWeight="Bold"/>
@@ -152,7 +147,7 @@
                 </StackPanel>
             </StackPanel>
         </Border>
-        <Border CornerRadius="10" BorderBrush="#2596be" BorderThickness="2" Background="Transparent" Grid.Row="2" Margin="5,0,5,2.5" Padding="15">
+        <Border CornerRadius="10" BorderBrush="#2596be" BorderThickness="2" Background="Transparent" Grid.Row="2" Margin="5,0,0,2.5" Padding="15">
             <Grid>
                 <Grid.RowDefinitions>
                     <RowDefinition Height="Auto"/>

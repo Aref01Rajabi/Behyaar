@@ -15,6 +15,7 @@
         </i:EventTrigger>
     </i:Interaction.Triggers>
 
+    
     <Border Background="#0d1e2b">
         <Grid>
             <Grid.RowDefinitions>
@@ -28,10 +29,10 @@
                     <ColumnDefinition Width="*"/>
                 </Grid.ColumnDefinitions>
 
-                <DockPanel Margin="8,2,2,0" Background="#112c41">
+                <DockPanel Margin="8,2,2,0">
                     <Image Source="D:\Others\Icons\telescope_500px.png" Width="34" Height="34" HorizontalAlignment="Left"/>
 
-                    <Label Grid.Column="0" Content="TPS App" FontSize="17" Foreground="Wheat" FontWeight="Bold" Height="30" Width="100" VerticalAlignment="Center"/>
+                    <Label Grid.Column="0" Content="TPS App" FontSize="17" Foreground="LightCyan" FontWeight="Bold" Height="30" Width="100" VerticalAlignment="Center"/>
                 </DockPanel>
 
                 <telerik:RadMenu FontWeight="Bold" Grid.Column="1" Background="#112c41" telerik:StyleManager.Theme="Expression_Dark" Height="28" VerticalAlignment="Center">
@@ -76,19 +77,19 @@
 
 
 
-                <telerik:RadTabControl Background="Transparent" Margin="10,5,5,10" Grid.Column="0" telerik:StyleManager.Theme="Expression_Dark" prism:RegionManager.RegionName="TabControlRegion">
+                <telerik:RadTabControl HeaderBackground="Transparent" Background="Transparent" Margin="10,5,5,10" Grid.Column="0" BorderBrush="#2596be" BorderThickness="2" telerik:StyleManager.Theme="Windows11" prism:RegionManager.RegionName="TabControlRegion">
 
-                    <telerik:RadTabItem Width="70" Header="Tasks">
+                    <telerik:RadTabItem HeaderForeground="White" Width="70" Header="Tasks">
                         <ContentControl prism:RegionManager.RegionName="TabTaskRegion"></ContentControl>
                     </telerik:RadTabItem>
 
 
-                    <telerik:RadTabItem Header="Patients" Width="70">
+                    <telerik:RadTabItem HeaderForeground="White" Header="Patients" Width="70">
                         <ContentControl prism:RegionManager.RegionName="TabPatientRegion"></ContentControl>
                     </telerik:RadTabItem>
 
 
-                    <telerik:RadTabItem Header="TimeLine" Width="70">
+                    <telerik:RadTabItem HeaderForeground="White" Header="TimeLine" Width="73">
                         <ContentControl prism:RegionManager.RegionName="TabTimeLineRegion"></ContentControl>
                         
                     </telerik:RadTabItem>
