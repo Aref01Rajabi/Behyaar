@@ -3,6 +3,8 @@ using System.Linq;
 using Prism.Mvvm;
 using System.Collections.ObjectModel;
 using DataBase.Models;
+using DataBase.Services;
+using Prism.Commands;
 
 
 namespace TabPatientModule.ViewModels
