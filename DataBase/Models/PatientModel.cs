@@ -23,7 +23,7 @@ namespace DataBase.Models
         public string Grade { get; set; }
         public string Task { get; set; }
         public string Description { get; set; }
-        public string PatientImage { get; set; }
+        public ImageSource PatientImage { get; set; }
         public List<Stage> Stages { get; set; } = new List<Stage>();
 
         public enum Stage

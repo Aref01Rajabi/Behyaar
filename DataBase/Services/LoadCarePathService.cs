@@ -10,7 +10,7 @@ using System.Windows;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
 
-namespace DataBase.Services
+namespace DataBase.LoadCarePathService
 {
     public class LoadCarePathService : ILoadCarePathService
     {
