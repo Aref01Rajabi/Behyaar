@@ -8,6 +8,8 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <None Remove="Avatar\c.png" />
+    <None Remove="Avatar\d.jpg" />
     <None Remove="Icons\Follow_up.png" />
     <None Remove="Icons\RadioTherapy.png" />
     <None Remove="Icons\Registery.png" />
@@ -19,6 +21,8 @@
   </ItemGroup>
 
   <ItemGroup>
+    <Resource Include="Avatar\c.png" />
+    <Resource Include="Avatar\d.jpg" />
     <Resource Include="Icons\Follow_up.png" />
     <Resource Include="Icons\RadioTherapy.png" />
     <Resource Include="Icons\Registery.png" />

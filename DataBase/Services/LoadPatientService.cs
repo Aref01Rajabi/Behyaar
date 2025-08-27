@@ -89,7 +89,7 @@ namespace DataBase.Services
                 Mobile = "09998887777",
                 Age = 18,
                 Gender = "woman",
-                PatientImage = @"../Avatar/no-profile-image.jpg",
+                PatientImage = @"E:\OisBehyaar\DataBase\Avatar\c.png",
                 Appointmeny = new DateTime(1998, 11, 19, 12, 00, 00),
                 StartTime = new TimeOnly(10,30),
                 EndTime = new TimeOnly(10,45),
