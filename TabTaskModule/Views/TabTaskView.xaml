@@ -80,16 +80,17 @@
                         <i:InvokeCommandAction Command="{Binding SelectedItemChangedCommand}" />
                     </i:EventTrigger>
                 </i:Interaction.Triggers>
+                
                 <telerik:RadListBox.ItemTemplate >
                     <DataTemplate>
                         <Border Width="auto" MinWidth="450" Height="50" Margin="5,0.5" Padding="2" Background="Transparent" BorderBrush="#2596be" BorderThickness="2" CornerRadius="4">
                             <DockPanel>
-                                <Image Source="D:\Others\Icons\person_480px.png" Width="35" Height="35" Margin="5"/>
+                                <Image Source="D:\Programming\Projects\Prism\MergedOis\ois\DataBase\Icons\person_480px.png" Width="35" Height="35" Margin="5"/>
                                 <StackPanel Margin="5">
                                     <DockPanel>
                                         <TextBlock VerticalAlignment="Center" Text="{Binding Task}" FontWeight="Bold" FontSize="12" Foreground="WhiteSmoke" Margin="5,3,5,0"/>
-                                        <TextBlock VerticalAlignment="Center" Text="{Binding FirstName}" FontSize="9" Foreground="WhiteSmoke" Margin="5,3,5,0"/>
-                                        <TextBlock VerticalAlignment="Center" Text="{Binding LastName}" FontSize="9" Foreground="WhiteSmoke" Margin="5,3,5,0"/>
+                                        <TextBlock VerticalAlignment="Center" Text="{Binding FirstName}" FontSize="9" Foreground="WhiteSmoke" Margin="5,3,1,0"/>
+                                        <TextBlock VerticalAlignment="Center" Text="{Binding LastName}" FontSize="9" Foreground="WhiteSmoke" Margin="1,3,5,0"/>
                                         <TextBlock VerticalAlignment="Center" Text="{Binding Appointmeny}" FontSize="9" Foreground="WhiteSmoke" Margin="5,3,5,0"/>
                                     </DockPanel>
                                     <TextBlock Text="{Binding Description}" FontSize="9" Foreground="#F0D9C4" Margin="5,0"/>

@@ -29,10 +29,10 @@
                     <ColumnDefinition Width="*"/>
                 </Grid.ColumnDefinitions>
 
-                <DockPanel Margin="8,2,2,0">
-                    <Image Source="D:\Others\Icons\telescope_500px.png" Width="34" Height="34" HorizontalAlignment="Left"/>
+                <DockPanel Margin="8,2,2,0" VerticalAlignment="Center">
+                    <Image Source="D:\Programming\Projects\Prism\MergedOis\ois\DataBase\Icons\hospital_512px.png" Width="34" Height="34" HorizontalAlignment="Left"/>
 
-                    <Label Grid.Column="0" Content="TPS App" FontSize="17" Foreground="LightCyan" FontWeight="Bold" Height="30" Width="100" VerticalAlignment="Center"/>
+                    <Label Grid.Column="0" Padding="4,3,10,2" Content="Behyaar" FontSize="17" Foreground="LightCyan" FontWeight="Bold" Height="30" Width="100" VerticalAlignment="Center"/>
                 </DockPanel>
 
                 <telerik:RadMenu FontWeight="Bold" Grid.Column="1" Background="#112c41" telerik:StyleManager.Theme="Expression_Dark" Height="28" VerticalAlignment="Center">

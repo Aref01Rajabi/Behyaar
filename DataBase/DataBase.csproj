@@ -9,6 +9,8 @@
 
   <ItemGroup>
     <None Remove="Icons\Follow_up.png" />
+    <None Remove="Icons\hospital_512px.png" />
+    <None Remove="Icons\person_480px.png" />
     <None Remove="Icons\RadioTherapy.png" />
     <None Remove="Icons\Registery.png" />
     <None Remove="Icons\Scan.png" />
@@ -20,6 +22,12 @@
 
   <ItemGroup>
     <Resource Include="Icons\Follow_up.png" />
+    <Resource Include="Icons\hospital_512px.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Icons\person_480px.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Resource>
     <Resource Include="Icons\RadioTherapy.png" />
     <Resource Include="Icons\Registery.png" />
     <Resource Include="Icons\Scan.png" />
