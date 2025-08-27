@@ -8,8 +8,8 @@
              d:DesignHeight="300" d:DesignWidth="300"
              xmlns:prism="http://prismlibrary.com/"
              prism:ViewModelLocator.AutoWireViewModel="True" 
-             xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation">
-
+             xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+             xmlns:i="http://schemas.microsoft.com/xaml/behaviors">
     <Grid>
         <Grid.RowDefinitions>
             <RowDefinition Height="45"/>
@@ -19,16 +19,24 @@
         <DockPanel Grid.Row="0">
             <DockPanel Margin="5 8">
                 <telerik:Label Content="Date:" telerik:StyleManager.Theme="Expression_Dark" VerticalAlignment="Center" HorizontalAlignment="Left" Margin="5 0 5 0" FontSize="11" />
-                <telerik:RadComboBox ItemsSource= "{Binding AvailableAppointmentDates}"
-                                     SelectedItem="{Binding SelectedDateTask, Mode=TwoWay}"
+                <telerik:RadComboBox SelectedItem="{Binding SelectedDateTask,Mode=TwoWay}"
+                                     ItemsSource="{Binding AvailableAppointmentDates}"
+                                     ClearSelectionButtonVisibility="Visible"
+                                     EmptyText="All"
+                                     HorizontalAlignment="Left"
                                      Name="TasksPageDateComboBox"
                                      Height="45"
                                      Width="120"
                                      FontSize="11"
                                      telerik:StyleManager.Theme="Expression_Dark"
-                                     Margin="0 7"
+                                     Margin="0 2.5"
                                      VerticalAlignment="Center">
-                    <telerik:RadComboBox.ItemTemplate>
+                    
+                    <telerik:RadComboBox.ClearSelectionButtonContent>
+                        <TextBlock TextAlignment="Left" Text="All" HorizontalAlignment="Left" Height="12" Width="110" FontSize="10" Padding="0" />
+                    </telerik:RadComboBox.ClearSelectionButtonContent>
+
+                <telerik:RadComboBox.ItemTemplate>
                         <DataTemplate>
                             <TextBlock Text="{Binding StringFormat='{}{0:yyyy/MM/dd}'}"/>
                         </DataTemplate>
@@ -38,7 +46,7 @@
 
             <DockPanel>
                 <telerik:Label telerik:StyleManager.Theme="Expression_Dark" Content="Search:" FontSize="11"></telerik:Label>
-                <telerik:RadWatermarkTextBox Text="{Binding SearchTask, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" Name="tbTasksSearch" telerik:StyleManager.Theme="Expression_Dark" FontSize="11" Height="26"  MinWidth="150" MaxWidth="520" Padding="1" HorizontalAlignment="Left"></telerik:RadWatermarkTextBox>
+                <telerik:RadWatermarkTextBox Text="{Binding SearchTask, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" Name="tbTasksSearch" telerik:StyleManager.Theme="Expression_Dark" FontSize="11" Height="26"  MinWidth="150" MaxWidth="520" Padding="1" HorizontalAlignment="Left" Background="Transparent" BorderBrush="#2596be"/>
             </DockPanel>
         </DockPanel>
 
@@ -55,8 +63,8 @@
 
 
             <telerik:RadListBox ItemsSource="{Binding FilteredTasks}"
+                                SelectedItem="{Binding SelectedPatient, Mode=TwoWay}"
                                 SelectionMode="Extended"
-                                BorderThickness="3"
                                 Background="Transparent" 
                                 telerik:StyleManager.Theme="Expression_Dark"
                                 ScrollViewer.VerticalScrollBarVisibility="Auto"
@@ -66,14 +74,20 @@
                                 Margin="10,0,10,10"
                                 Grid.Column="0"
                                 Grid.Row="0">
+
+                <i:Interaction.Triggers>
+                    <i:EventTrigger EventName="SelectionChanged">
+                        <i:InvokeCommandAction Command="{Binding SelectedItemChangedCommand}" />
+                    </i:EventTrigger>
+                </i:Interaction.Triggers>
                 <telerik:RadListBox.ItemTemplate >
                     <DataTemplate>
-                        <Border Width="auto" MinWidth="450" Height="50" Margin="5" Padding="5" Background="#2596be" CornerRadius="4">
+                        <Border Width="auto" MinWidth="450" Height="50" Margin="5,0.5" Padding="2" Background="Transparent" BorderBrush="#2596be" BorderThickness="2" CornerRadius="4">
                             <DockPanel>
                                 <Image Source="D:\Others\Icons\person_480px.png" Width="35" Height="35" Margin="5"/>
                                 <StackPanel Margin="5">
                                     <DockPanel>
-                                        <TextBlock VerticalAlignment="Center" Text="{Binding Task}" FontWeight="Bold" FontSize="12" Foreground="Black" Margin="5,3,5,0"/>
+                                        <TextBlock VerticalAlignment="Center" Text="{Binding Task}" FontWeight="Bold" FontSize="12" Foreground="WhiteSmoke" Margin="5,3,5,0"/>
                                         <TextBlock VerticalAlignment="Center" Text="{Binding FirstName}" FontSize="9" Foreground="WhiteSmoke" Margin="5,3,5,0"/>
                                         <TextBlock VerticalAlignment="Center" Text="{Binding LastName}" FontSize="9" Foreground="WhiteSmoke" Margin="5,3,5,0"/>
                                         <TextBlock VerticalAlignment="Center" Text="{Binding Appointmeny}" FontSize="9" Foreground="WhiteSmoke" Margin="5,3,5,0"/>

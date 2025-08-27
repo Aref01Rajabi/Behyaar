@@ -1,14 +1,11 @@
 ﻿using System;
-using System.Collections.Generic;
 using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using Prism.Commands;
 using Prism.Mvvm;
-using DataBase.Models;
-using DataBase.Interfaces;
-using DataBase.Services;
 using System.Collections.ObjectModel;
+using DataBase.Models;
+using DataBase.Services;
+using Prism.Commands;
+
 
 namespace TabPatientModule.ViewModels
 {
@@ -17,6 +14,20 @@ namespace TabPatientModule.ViewModels
         public ObservableCollection<DateTime> AvailableAppointmentDates { get; set; }
         public ObservableCollection<PatientModel> AllPatients { get; set; }
 
+        public LoadPatientService LoadPatientService { get; set; }
+        public DelegateCommand SelectedItemChangedCommand { get; set; }
+
+        private void SendPatienDeltialInfoToDB()
+        {
+            LoadPatientService.SetSelectedPatientDetailInfo(SelectedPatient);
+        }
+
+        private PatientModel _selectedPatient;
+        public PatientModel SelectedPatient
+        {
+            get { return _selectedPatient; }
+            set { SetProperty(ref _selectedPatient, value); }
+        }
 
         private DateTime? _selectedDatePatient;
         public DateTime? SelectedDatePatient
@@ -47,7 +58,7 @@ namespace TabPatientModule.ViewModels
             set => SetProperty(ref _filteredPatients, value);
         }
 
-        public TabPatientViewModel()
+        public TabPatientViewModel(LoadPatientService loadPatientService)
         {
             AllPatients = DataBase.Services.LoadPatientService.Patients;
 
@@ -58,6 +69,8 @@ namespace TabPatientModule.ViewModels
             );
 
             FilteredPatients = new ObservableCollection<PatientModel>(AllPatients);
+            LoadPatientService = loadPatientService;
+            SelectedItemChangedCommand = new DelegateCommand(SendPatienDeltialInfoToDB);
         }
 
 
@@ -72,7 +85,7 @@ namespace TabPatientModule.ViewModels
 
             if (!string.IsNullOrWhiteSpace(SearchPatient))
             {
-                filtered = filtered.Where(p => p.FirstName.Contains(SearchPatient, StringComparison.OrdinalIgnoreCase));
+                filtered = filtered.Where(p => $"{p.FirstName}{p.LastName}".Trim().ToLower().Contains(SearchPatient.Trim().ToLower(), StringComparison.OrdinalIgnoreCase));
             }
 
             FilteredPatients = new ObservableCollection<PatientModel>(filtered);

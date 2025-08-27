@@ -1,4 +1,7 @@
-﻿using System.Windows.Controls;
+﻿using DataBase.Interfaces;
+using DataBase.Models;
+using DataBase.Services;
+using System.Windows.Controls;
 
 namespace DetailinfoModule.Views
 {
@@ -7,7 +10,7 @@ namespace DetailinfoModule.Views
     /// </summary>
     public partial class DetailUserControl : UserControl
     {
-        public DetailUserControl()
+        public DetailUserControl(ILoadCarePathService loadPatient)
         {
             InitializeComponent();
         }

@@ -6,11 +6,10 @@ using System.Threading.Tasks;
 using System.Windows;
 using System.Windows.Media;
 
-namespace DetailinfoModule.Models
+namespace DataBase.Models
 {
     public class TreatmentStepModel
     {
-        public int StepNumber { get; set; }
         public string StepName { get; set; }
         public Brush ForeColor { get; set; }
         public Visibility Visibility { get; set; }

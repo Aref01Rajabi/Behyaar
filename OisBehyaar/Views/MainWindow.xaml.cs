@@ -13,18 +13,18 @@ namespace OisBehyaar.Views
     /// </summary>
     public partial class MainWindow : Window
     {
-        private readonly IRegionManager _regionManager;
+        //private readonly IRegionManager _regionManager;
         public MainWindow(IRegionManager regionManager)
         {
             InitializeComponent();
-            _regionManager = regionManager;
+            //_regionManager = regionManager;
         }
 
-        private void Window_Loaded(object sender, RoutedEventArgs e)
-        {
-            _regionManager.RequestNavigate("TabTaskRegion", nameof(TabTaskView));
-            _regionManager.RequestNavigate("TabPatientRegion", nameof(TabPatientView));
-            _regionManager.RequestNavigate("TabTimeLineRegion", nameof(TabTimeLineView));
-        }
+        //private void Window_Loaded(object sender, RoutedEventArgs e)
+        //{
+        //    _regionManager.RequestNavigate("TabTaskRegion", nameof(TabTaskView));
+        //    _regionManager.RequestNavigate("TabPatientRegion", nameof(TabPatientView));
+        //    _regionManager.RequestNavigate("TabTimeLineRegion", nameof(TabTimeLineView));
+        //}
     }
 }

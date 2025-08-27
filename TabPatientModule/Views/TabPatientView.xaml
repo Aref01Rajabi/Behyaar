@@ -8,9 +8,11 @@
              d:DesignHeight="300" d:DesignWidth="300"
              xmlns:prism="http://prismlibrary.com/"
              prism:ViewModelLocator.AutoWireViewModel="True" 
-             xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation">
-    
-    <Grid>
+             xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+             xmlns:i="http://schemas.microsoft.com/xaml/behaviors">
+
+
+        <Grid>
         <Grid.RowDefinitions>
             <RowDefinition Height="45"/>
             <RowDefinition Height="*"/>
@@ -22,12 +24,20 @@
                 <telerik:RadComboBox ItemsSource="{Binding AvailableAppointmentDates}"
                                      SelectedItem="{Binding SelectedDatePatient, Mode=TwoWay}"
                                      Name="PatientsPageDateComboBox"
+                                     ClearSelectionButtonVisibility="Visible"
+                                     EmptyText="All"
                                      Height="45"
-                                     Width=" 120"
+                                     Width="120"
                                      FontSize="11" 
                                      telerik:StyleManager.Theme="Expression_Dark"
-                                     Margin="0 7"
+                                     Margin="0 2.5"
                                      VerticalAlignment="Center">
+
+
+                    <telerik:RadComboBox.ClearSelectionButtonContent>
+                        <TextBlock TextAlignment="Left" Text="All" HorizontalAlignment="Left" Height="12" Width="110" FontSize="10" Padding="0" />
+                    </telerik:RadComboBox.ClearSelectionButtonContent>
+
                     <telerik:RadComboBox.ItemTemplate>
                         <DataTemplate>
                             <TextBlock Text="{Binding StringFormat='{}{0:yyyy/MM/dd}'}"/>
@@ -46,7 +56,9 @@
                                              MinWidth="150"
                                              MaxWidth="520"
                                              Padding="1"
-                                             HorizontalAlignment="Left">
+                                             HorizontalAlignment="Left"
+                                             Background="Transparent"
+                                             BorderBrush="#2596be">
                     
                 </telerik:RadWatermarkTextBox>
             </DockPanel>
@@ -62,8 +74,9 @@
             </Grid.RowDefinitions>
 
             <telerik:RadListBox ItemsSource="{Binding FilteredPatients}"
+                                SelectedItem="{Binding SelectedPatient, Mode=TwoWay}"
                                 SelectionMode="Extended"
-                                BorderThickness="3"
+                                BorderBrush="Transparent"
                                 Background="Transparent" 
                                 telerik:StyleManager.Theme="Expression_Dark"
                                 ScrollViewer.VerticalScrollBarVisibility="Auto"
@@ -75,15 +88,21 @@
                                 Grid.Row="0">
 
 
+                <i:Interaction.Triggers>
+                    <i:EventTrigger EventName="SelectionChanged">
+                        <i:InvokeCommandAction Command="{Binding SelectedItemChangedCommand}" />
+                    </i:EventTrigger>
+                </i:Interaction.Triggers>
+
                 <telerik:RadListBox.ItemTemplate >
                     <DataTemplate>
-                        <Border Width="auto" MinWidth="450" Height="50" Margin="5" Padding="5" Background="#2596be" CornerRadius="4">
+                        <Border BorderBrush="#2596be" BorderThickness="2" Width="auto" MinWidth="450" Height="50" Margin="5" Padding="5" Background="Transparent" CornerRadius="4">
                             <DockPanel>
                                 <Image Source="D:\Others\Icons\person_480px.png" Width="35" Height="35" Margin="5"/>
                                 <StackPanel Margin="5">
                                     <DockPanel>
-                                    <TextBlock Text="{Binding FirstName}" FontWeight="Bold" FontSize="12" Foreground="Black" Margin="2,0"/>
-                                    <TextBlock Text="{Binding LastName}" FontWeight="Bold" FontSize="12" Foreground="Black" Margin="2,0"/>
+                                    <TextBlock Text="{Binding FirstName}" FontWeight="Bold" FontSize="12" Foreground="White" Margin="2,0"/>
+                                    <TextBlock Text="{Binding LastName}" FontWeight="Bold" FontSize="12" Foreground="White" Margin="2,0"/>
                                     </DockPanel>
                                     <DockPanel>
                                         <TextBlock Text="{Binding Task}" FontSize="9" Foreground="WhiteSmoke" Margin="5,0"/>

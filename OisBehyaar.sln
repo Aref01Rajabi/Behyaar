@@ -11,11 +11,11 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TabTaskModule", "TabTaskMod
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TabPatientModule", "TabPatientModule\TabPatientModule.csproj", "{66BC0EB2-2063-4DB9-8402-A80B0C129B38}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataBase", "DataBase\DataBase.csproj", "{ECC6CF2E-C546-4DE6-AC74-3AE396553F40}"
-EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DetailinfoModule", "DetailinfoModule\DetailinfoModule.csproj", "{EAEF8B3C-D3EE-45A1-B5AD-A934B9F9E6D9}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TabTimeLineModule", "TabTimeLineModule\TabTimeLineModule.csproj", "{7F74DE07-045C-4A03-BC3F-10E4E09E66AA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataBase", "DataBase\DataBase.csproj", "{ACA5EAAC-512E-48AB-80CF-97A13E884E26}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -35,10 +35,6 @@ Global
 		{66BC0EB2-2063-4DB9-8402-A80B0C129B38}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{66BC0EB2-2063-4DB9-8402-A80B0C129B38}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{66BC0EB2-2063-4DB9-8402-A80B0C129B38}.Release|Any CPU.Build.0 = Release|Any CPU
-		{ECC6CF2E-C546-4DE6-AC74-3AE396553F40}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{ECC6CF2E-C546-4DE6-AC74-3AE396553F40}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{ECC6CF2E-C546-4DE6-AC74-3AE396553F40}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{ECC6CF2E-C546-4DE6-AC74-3AE396553F40}.Release|Any CPU.Build.0 = Release|Any CPU
 		{EAEF8B3C-D3EE-45A1-B5AD-A934B9F9E6D9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{EAEF8B3C-D3EE-45A1-B5AD-A934B9F9E6D9}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{EAEF8B3C-D3EE-45A1-B5AD-A934B9F9E6D9}.Release|Any CPU.ActiveCfg = Release|Any CPU
@@ -47,6 +43,10 @@ Global
 		{7F74DE07-045C-4A03-BC3F-10E4E09E66AA}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{7F74DE07-045C-4A03-BC3F-10E4E09E66AA}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{7F74DE07-045C-4A03-BC3F-10E4E09E66AA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ACA5EAAC-512E-48AB-80CF-97A13E884E26}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ACA5EAAC-512E-48AB-80CF-97A13E884E26}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ACA5EAAC-512E-48AB-80CF-97A13E884E26}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ACA5EAAC-512E-48AB-80CF-97A13E884E26}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
