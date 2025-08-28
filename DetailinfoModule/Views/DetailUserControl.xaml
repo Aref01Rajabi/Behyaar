@@ -90,7 +90,7 @@
                     MinWidth="150"
                     MinHeight="200">
                 <Image Source="{Binding Patient.PatientImage}"
-                       Stretch="UniformToFill">
+                       Stretch="Uniform">
                     <Image.Clip>
                         <RectangleGeometry RadiusX="9" RadiusY="9" Rect="0,0,190,240"/>
                     </Image.Clip>
@@ -160,98 +160,6 @@
                        FontSize="16" 
                        Foreground="White"/>
 
-                <ScrollViewer Grid.Row="1"
-                          HorizontalScrollBarVisibility="Auto"
-                          VerticalScrollBarVisibility="Disabled"
-                          VerticalAlignment="Stretch"
-                          Padding="17,0,17,0">
-                    <ScrollViewer.Resources>
-                        <Style TargetType="{x:Type Thumb}">
-                            <Setter Property="Background" Value="#2596be"/>
-                            <Setter Property="Opacity" Value="0.6"/>
-                            <Setter Property="Template">
-                                <Setter.Value>
-                                    <ControlTemplate TargetType="{x:Type Thumb}">
-                                        <Border Background="{TemplateBinding Background}"
-                            CornerRadius="6"
-                            Margin="2"/>
-                                    </ControlTemplate>
-                                </Setter.Value>
-                            </Setter>
-                            <Style.Triggers>
-                                <Trigger Property="IsMouseOver" Value="True">
-                                    <Setter Property="Opacity" Value="0.8"/>
-                                </Trigger>
-                                <Trigger Property="IsDragging" Value="True">
-                                    <Setter Property="Opacity" Value="1"/>
-                                </Trigger>
-                            </Style.Triggers>
-                        </Style>
-
-                        <Style TargetType="{x:Type ScrollBar}">
-                            <Setter Property="Template">
-                                <Setter.Value>
-                                    <ControlTemplate TargetType="{x:Type ScrollBar}">
-                                        <Grid Background="Transparent">
-                                            <Track x:Name="PART_Track">
-                                                <Track.Thumb>
-                                                    <Thumb />
-                                                </Track.Thumb>
-                                            </Track>
-                                        </Grid>
-                                    </ControlTemplate>
-                                </Setter.Value>
-                            </Setter>
-                        </Style>
-                    </ScrollViewer.Resources>
-
-
-                    <StackPanel Orientation="Horizontal" 
-                            HorizontalAlignment="Center" 
-                            VerticalAlignment="Center">
-
-                        <ItemsControl  ItemsSource="{Binding CarePath}">
-                            <ItemsControl.ItemsPanel>
-                                <ItemsPanelTemplate>
-                                    <StackPanel Orientation="Horizontal" VerticalAlignment="Center"/>
-                                </ItemsPanelTemplate>
-                            </ItemsControl.ItemsPanel>
-
-                            <ItemsControl.ItemTemplate>
-                                <DataTemplate>
-                                    <StackPanel Margin="2" HorizontalAlignment="Center" Style="{StaticResource HoverScaleStackPanel}">
-                                        <telerik:RadButton Style="{StaticResource FlatButtonStyle}"
-                                            Command="{Binding DataContext.currentTask, RelativeSource={RelativeSource AncestorType=UserControl}}"
-                                            IsEnabled="{Binding isenalbed}"
-                                            Foreground="{Binding ForeColor}" 
-                                            Width="100" Height="100" 
-                                            VerticalAlignment="Center"
-                                            CommandParameter="{Binding StepName}">
-                                            <StackPanel>
-                                                <Image Source="{Binding StepIcon}"/>
-                                            </StackPanel>
-                                        </telerik:RadButton>
-
-                                        <TextBlock Text="{Binding StepName}" 
-                                               HorizontalAlignment="Center" 
-                                               TextWrapping="Wrap" 
-                                               Width="100" 
-                                               TextAlignment="Center"
-                                               Foreground="White"
-                                               Margin="5"/>
-
-                                        <Rectangle Width="60" Height="4" Fill="Aqua" 
-                                                   VerticalAlignment="Center" 
-                                                   Margin="15"
-                                                   RadiusX="3" RadiusY="3"
-                                                   Visibility="{Binding Visibility}"/>
-                                    </StackPanel>
-                                </DataTemplate>
-                            </ItemsControl.ItemTemplate>
-                        </ItemsControl>
-
-                    </StackPanel>
-                </ScrollViewer>
             </Grid>
         </Border>
     </Grid>

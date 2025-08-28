@@ -29,6 +29,7 @@ namespace DataBase.Services
 
         public static ObservableCollection<PatientModel> Patients = new ObservableCollection<PatientModel>
         {
+            
             new PatientModel()
             {
                 Id = 1,
@@ -176,7 +177,30 @@ namespace DataBase.Services
                 Age = 18,
                 Gender = "woman",
                 PatientImage = new BitmapImage(new Uri($"pack://application:,,,/DataBase;component/Avatar/c.png", UriKind.Absolute)),
-                Appointmeny = new DateTime(1998, 11, 19, 12, 00, 00),
+                Appointmeny = new DateTime(2020, 11, 19, 12, 00, 00),
+                StartTime = new TimeOnly(10,30),
+                EndTime = new TimeOnly(10,45),
+                Grade = "B",
+                Stages = new List<PatientModel.Stage>
+                {
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Follow_up
+                },
+                Description = "Description for treatment level..."
+            },
+            new PatientModel()
+            {
+                Id = 2,
+                Task = "Radio Therapy Step 4",
+                FirstName = "aref",
+                LastName = "rajabi",
+                Mobile = "09998887777",
+                Age = 18,
+                Gender = "woman",
+                PatientImage = new BitmapImage(new Uri($"pack://application:,,,/DataBase;component/Avatar/c.png", UriKind.Absolute)),
+                Appointmeny = new DateTime(2030, 11, 19, 12, 00, 00),
                 StartTime = new TimeOnly(10,30),
                 EndTime = new TimeOnly(10,45),
                 Grade = "B",
