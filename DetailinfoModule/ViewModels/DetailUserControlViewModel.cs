@@ -34,20 +34,18 @@ namespace DetailinfoModule.ViewModels
             public DetailUserControlViewModel(IRegionManager regionManager, LoadPatientService loadPatient, ILoadCarePathService loadCarePath)
             {
                 _regionManager = regionManager;
-            _loadCarePath = loadCarePath;
-            currentTask = new DelegateCommand<string>(OnClick);
+                _loadCarePath = loadCarePath;
+                currentTask = new DelegateCommand<string>(OnClick);
                 loadPatientService = loadPatient;
                 loadPatientService.RefreshDetaiolUserControl += RefreshPage;
-            Patient = loadPatientService.GetSelectedPatientDetailInfo();
-            
-        }
+            }
 
           
             private void RefreshPage()
             {
             Patient = loadPatientService.GetSelectedPatientDetailInfo();
             CarePath = _loadCarePath.Load_CarePath(Patient);
-        }
+            }
 
 
             private void OnClick(string StepName)
