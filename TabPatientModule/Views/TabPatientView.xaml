@@ -11,7 +11,7 @@
              xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
              xmlns:i="http://schemas.microsoft.com/xaml/behaviors">
     <UserControl.Resources>
-        <Style x:Key="TaskListBoxItemStyle" TargetType="telerik:RadListBoxItem">
+        <Style x:Key="ListBoxItemStyle" TargetType="telerik:RadListBoxItem">
             <Setter Property="RenderTransformOrigin" Value="0.5,0.5"/>
             <Setter Property="RenderTransform">
                 <Setter.Value>
@@ -63,7 +63,7 @@
             </Setter>
         </Style>
 
-        <DataTemplate x:Key="TaskListBoxItemTemplate">
+        <DataTemplate x:Key="ListBoxItemTemplate">
             <DockPanel>
                 <StackPanel Margin="5">
                     <DockPanel Margin="3,0,0,0">
@@ -181,28 +181,27 @@
             <Grid.RowDefinitions>
                 <RowDefinition Height="*"/>
             </Grid.RowDefinitions>
-            <ScrollViewer          VerticalScrollBarVisibility="Auto"
-                                    HorizontalScrollBarVisibility="Disabled"
-                                        HorizontalAlignment="Stretch">
-                <ScrollViewer.Resources>
+            <telerik:RadListBox
+                    ItemsSource="{Binding FilteredPatients}"
+                    SelectedItem="{Binding SelectedPatient, Mode=TwoWay}"
+                    SelectionMode="Extended"
+                    Background="Transparent"
+                    BorderThickness="0"
+                    ScrollViewer.VerticalScrollBarVisibility="Auto"
+                    ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+                    ScrollViewer.PanningMode="VerticalFirst"
+                    HorizontalAlignment="Stretch"
+                    VerticalAlignment="Stretch"
+                    Margin="10,0,10,10"
+                    ItemContainerStyle="{StaticResource ListBoxItemStyle}"
+                    ItemTemplate="{StaticResource ListBoxItemTemplate}"
+                    Grid.Row="0"
+                    Grid.Column="0">
+
+                <telerik:RadListBox.Resources>
                     <Style TargetType="{x:Type Thumb}" BasedOn="{StaticResource CustomThumbStyle}"/>
                     <Style TargetType="{x:Type ScrollBar}" BasedOn="{StaticResource CustomScrollBarStyle}"/>
-                </ScrollViewer.Resources>
-            <telerik:RadListBox ItemsSource="{Binding FilteredPatients}"
-                                SelectedItem="{Binding SelectedPatient, Mode=TwoWay}"
-                                ItemContainerStyle="{StaticResource TaskListBoxItemStyle}"
-                                ItemTemplate="{StaticResource TaskListBoxItemTemplate}"
-                                SelectionMode="Extended"
-                                BorderBrush="Transparent"
-                                Background="Transparent" 
-                                ScrollViewer.VerticalScrollBarVisibility="Auto"
-                                ScrollViewer.HorizontalScrollBarVisibility="Disabled"
-                                HorizontalAlignment="Stretch"
-                                VerticalAlignment="Stretch"
-                                Margin="10,0,10,10"
-                                Grid.Column="0"
-                                Grid.Row="0">
-
+                </telerik:RadListBox.Resources>
 
                 <i:Interaction.Triggers>
                     <i:EventTrigger EventName="SelectionChanged">
@@ -210,7 +209,7 @@
                     </i:EventTrigger>
                 </i:Interaction.Triggers>
             </telerik:RadListBox>
-            </ScrollViewer>
+
 
         </Grid>
     </Grid>

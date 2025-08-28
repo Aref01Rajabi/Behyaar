@@ -170,30 +170,33 @@
             </DockPanel>
         </DockPanel>
 
-        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
-            <ScrollViewer.Resources>
+
+        <telerik:RadListBox Grid.Row="1"
+                    ItemsSource="{Binding FilteredTasks}"
+                    SelectedItem="{Binding SelectedPatient, Mode=TwoWay}"
+                    SelectionMode="Extended"
+                    Background="Transparent"
+                    BorderThickness="0"
+                    ScrollViewer.VerticalScrollBarVisibility="Auto"
+                    ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+                    ScrollViewer.PanningMode="VerticalFirst"
+                    HorizontalAlignment="Stretch"
+                    VerticalAlignment="Stretch"
+                    Margin="10,0,10,10"
+                    ItemContainerStyle="{StaticResource TaskListBoxItemStyle}"
+                    ItemTemplate="{StaticResource TaskListBoxItemTemplate}">
+
+            <telerik:RadListBox.Resources>
                 <Style TargetType="{x:Type Thumb}" BasedOn="{StaticResource CustomThumbStyle}"/>
                 <Style TargetType="{x:Type ScrollBar}" BasedOn="{StaticResource CustomScrollBarStyle}"/>
-            </ScrollViewer.Resources>
+            </telerik:RadListBox.Resources>
 
-            <telerik:RadListBox ItemsSource="{Binding FilteredTasks}"
-                                SelectedItem="{Binding SelectedPatient, Mode=TwoWay}"
-                                SelectionMode="Extended"
-                                Background="Transparent"
-                                ScrollViewer.VerticalScrollBarVisibility="Auto"
-                                ScrollViewer.HorizontalScrollBarVisibility="Disabled"
-                                HorizontalAlignment="Stretch"
-                                VerticalAlignment="Stretch"
-                                Margin="10,0,10,10"
-                                BorderThickness="0"
-                                ItemContainerStyle="{StaticResource TaskListBoxItemStyle}"
-                                ItemTemplate="{StaticResource TaskListBoxItemTemplate}">
-                <i:Interaction.Triggers>
-                    <i:EventTrigger EventName="SelectionChanged">
-                        <i:InvokeCommandAction Command="{Binding SelectedItemChangedCommand}" />
-                    </i:EventTrigger>
-                </i:Interaction.Triggers>
-            </telerik:RadListBox>
-        </ScrollViewer>
+            <i:Interaction.Triggers>
+                <i:EventTrigger EventName="SelectionChanged">
+                    <i:InvokeCommandAction Command="{Binding SelectedItemChangedCommand}" />
+                </i:EventTrigger>
+            </i:Interaction.Triggers>
+        </telerik:RadListBox>
+
     </Grid>
 </UserControl>
