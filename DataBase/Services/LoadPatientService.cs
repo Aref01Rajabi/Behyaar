@@ -39,7 +39,7 @@ namespace DataBase.Services
                 Mobile = "09998887777",
                 Age = 45,
                 Gender = "Man",
-                PatientImage = new BitmapImage(new Uri($"pack://application:,,,/DataBase;component/Avatar/c.png", UriKind.Absolute)),
+                PatientImage = new BitmapImage(new Uri($"pack://application:,,,/DataBase;component/Avatar/b.jpg", UriKind.Absolute)),
                 Appointmeny = new DateTime(1998, 12, 19, 12, 00, 00),
                 StartTime = new TimeOnly(10,15),
                 EndTime = new TimeOnly(10,30),

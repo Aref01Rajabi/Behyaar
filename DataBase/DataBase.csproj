@@ -8,6 +8,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <None Remove="Avatar\b.jpg" />
     <None Remove="Avatar\c.png" />
     <None Remove="Avatar\d.jpg" />
     <None Remove="Icons\Follow_up.png" />
@@ -23,6 +24,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <Resource Include="Avatar\b.jpg" />
     <Resource Include="Avatar\c.png" />
     <Resource Include="Avatar\d.jpg" />
     <Resource Include="Icons\Follow_up.png" />
