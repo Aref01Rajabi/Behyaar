@@ -78,7 +78,7 @@
                                 SelectionMode="Extended"
                                 BorderBrush="Transparent"
                                 Background="Transparent" 
-                                telerik:StyleManager.Theme="Expression_Dark"
+                                telerik:StyleManager.Theme="Office2013"
                                 ScrollViewer.VerticalScrollBarVisibility="Auto"
                                 ScrollViewer.HorizontalScrollBarVisibility="Disabled"
                                 HorizontalAlignment="Stretch"
