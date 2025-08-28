@@ -90,7 +90,7 @@
                     MinWidth="150"
                     MinHeight="200">
                 <Image Source="{Binding Patient.PatientImage}"
-                       Stretch="UniformToFill">
+                       Stretch="Uniform">
                     <Image.Clip>
                         <RectangleGeometry RadiusX="9" RadiusY="9" Rect="0,0,190,240"/>
                     </Image.Clip>
