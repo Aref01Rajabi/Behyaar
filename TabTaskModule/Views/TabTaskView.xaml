@@ -67,7 +67,7 @@
 
         <DataTemplate x:Key="TaskListBoxItemTemplate">
             <DockPanel>
-                <StackPanel Margin="5" MaxHeight="40">
+                <StackPanel Margin="5" MaxHeight="40" VerticalAlignment="Center">
                     <DockPanel>
                         <TextBlock VerticalAlignment="Center" Text="{Binding Task}" FontWeight="Bold" FontSize="12" Foreground="WhiteSmoke" Margin="5,0,5,0"/>
                         <TextBlock VerticalAlignment="Center" Text="{Binding FirstName}" FontSize="9" Foreground="WhiteSmoke" Margin="5,3,1,0"/>
@@ -76,7 +76,11 @@
                     </DockPanel>
                     <TextBlock Text="{Binding Description}" MaxWidth="500" FontSize="9" Foreground="#F0D9C4" Margin="5,0"/>
                 </StackPanel>
-                <Image Source="{Binding PatientImage}" Width="35" Height="35" Margin="5" DockPanel.Dock="Right"/>
+                <Ellipse Width="35" Height="35" Margin="5" DockPanel.Dock="Right" Stroke="#FF00B9FC" StrokeThickness="2">
+                    <Ellipse.Fill>
+                        <ImageBrush ImageSource="{Binding PatientImage}" Stretch="UniformToFill"/>
+                    </Ellipse.Fill>
+                </Ellipse>
                 <Image Source="{Binding StepIcon}" Width="35" Height="35" Margin="5" HorizontalAlignment="Right"/>
             </DockPanel>
         </DataTemplate>
