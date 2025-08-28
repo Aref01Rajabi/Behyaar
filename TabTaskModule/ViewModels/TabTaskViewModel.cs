@@ -25,7 +25,8 @@ namespace TabTaskModule.ViewModels
 
         private void SendPatienDeltialInfoToDB()
         {
-            LoadPatientService.SetSelectedPatientDetailInfo(SelectedPatient);
+            if(SelectedPatient!=null)
+                LoadPatientService.SetSelectedPatientDetailInfo(SelectedPatient);
         }
 
 
