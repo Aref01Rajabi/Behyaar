@@ -268,7 +268,268 @@ namespace DataBase.Services
                     PatientModel.Stage.Registery,
                 },
                 Description = "Description for treatment level... bljhbkuhvycjgvhbvhgjyuhijhgyuhjggtyuihhjkmlkjbyuovuicvyicycvljknlbgfyguihjkmcghjdtfygujbkhvmghfjdrtfygubhkhghgvghbkhvjgycvhkjblljblblhjblhjbhjkbkjhbkjhbhkjbkhbkhjbkjhbmf"
-            }
+            },
+                        new PatientModel()
+            {
+                Id = 8,
+                Task = "Scan Step 1",
+                FirstName = "Sara",
+                LastName = "Imani",
+                Mobile = "09998887777",
+                Age = 12,
+                Gender = "woman",
+                PatientImage = new BitmapImage(new Uri($"pack://application:,,,/DataBase;component/Avatar/c.png", UriKind.Absolute)),
+                Appointmeny = new DateTime(2024, 12, 11, 12, 00, 00),
+                StartTime = new TimeOnly(10,30),
+                EndTime = new TimeOnly(10,45),
+                Grade = "B",
+                Stages = new List<PatientModel.Stage>
+                {
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Follow_up,
+                    PatientModel.Stage.RadioTherapy,
+                    PatientModel.Stage.Follow_up,
+                    PatientModel.Stage.RadioTherapy,
+                    PatientModel.Stage.Registery,
+                },
+                Description = "Description for treatment level... bljhbkuhvycjgvhbvhgjyuhijhgyuhjggtyuihhjkmlkjbyuovuicvyicycvljknlbgfyguihjkmcghjdtfygujbkhvmghfjdrtfygubhkhghgvghbkhvjgycvhkjblljblblhjblhjbhjkbkjhbkjhbhkjbkhbkhjbkjhbmf"
+            },            new PatientModel()
+            {
+                Id = 8,
+                Task = "Scan Step 1",
+                FirstName = "Sara",
+                LastName = "Imani",
+                Mobile = "09998887777",
+                Age = 12,
+                Gender = "woman",
+                PatientImage = new BitmapImage(new Uri($"pack://application:,,,/DataBase;component/Avatar/c.png", UriKind.Absolute)),
+                Appointmeny = new DateTime(2024, 12, 11, 12, 00, 00),
+                StartTime = new TimeOnly(10,30),
+                EndTime = new TimeOnly(10,45),
+                Grade = "B",
+                Stages = new List<PatientModel.Stage>
+                {
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Follow_up,
+                    PatientModel.Stage.RadioTherapy,
+                    PatientModel.Stage.Follow_up,
+                    PatientModel.Stage.RadioTherapy,
+                    PatientModel.Stage.Registery,
+                },
+                Description = "Description for treatment level... bljhbkuhvycjgvhbvhgjyuhijhgyuhjggtyuihhjkmlkjbyuovuicvyicycvljknlbgfyguihjkmcghjdtfygujbkhvmghfjdrtfygubhkhghgvghbkhvjgycvhkjblljblblhjblhjbhjkbkjhbkjhbhkjbkhbkhjbkjhbmf"
+            },            new PatientModel()
+            {
+                Id = 8,
+                Task = "Scan Step 1",
+                FirstName = "Sara",
+                LastName = "Imani",
+                Mobile = "09998887777",
+                Age = 12,
+                Gender = "woman",
+                PatientImage = new BitmapImage(new Uri($"pack://application:,,,/DataBase;component/Avatar/c.png", UriKind.Absolute)),
+                Appointmeny = new DateTime(2024, 12, 11, 12, 00, 00),
+                StartTime = new TimeOnly(10,30),
+                EndTime = new TimeOnly(10,45),
+                Grade = "B",
+                Stages = new List<PatientModel.Stage>
+                {
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Follow_up,
+                    PatientModel.Stage.RadioTherapy,
+                    PatientModel.Stage.Follow_up,
+                    PatientModel.Stage.RadioTherapy,
+                    PatientModel.Stage.Registery,
+                },
+                Description = "Description for treatment level... bljhbkuhvycjgvhbvhgjyuhijhgyuhjggtyuihhjkmlkjbyuovuicvyicycvljknlbgfyguihjkmcghjdtfygujbkhvmghfjdrtfygubhkhghgvghbkhvjgycvhkjblljblblhjblhjbhjkbkjhbkjhbhkjbkhbkhjbkjhbmf"
+            },            new PatientModel()
+            {
+                Id = 8,
+                Task = "Scan Step 1",
+                FirstName = "Sara",
+                LastName = "Imani",
+                Mobile = "09998887777",
+                Age = 12,
+                Gender = "woman",
+                PatientImage = new BitmapImage(new Uri($"pack://application:,,,/DataBase;component/Avatar/c.png", UriKind.Absolute)),
+                Appointmeny = new DateTime(2024, 12, 11, 12, 00, 00),
+                StartTime = new TimeOnly(10,30),
+                EndTime = new TimeOnly(10,45),
+                Grade = "B",
+                Stages = new List<PatientModel.Stage>
+                {
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Follow_up,
+                    PatientModel.Stage.RadioTherapy,
+                    PatientModel.Stage.Follow_up,
+                    PatientModel.Stage.RadioTherapy,
+                    PatientModel.Stage.Registery,
+                },
+                Description = "Description for treatment level... bljhbkuhvycjgvhbvhgjyuhijhgyuhjggtyuihhjkmlkjbyuovuicvyicycvljknlbgfyguihjkmcghjdtfygujbkhvmghfjdrtfygubhkhghgvghbkhvjgycvhkjblljblblhjblhjbhjkbkjhbkjhbhkjbkhbkhjbkjhbmf"
+            },            new PatientModel()
+            {
+                Id = 8,
+                Task = "Scan Step 1",
+                FirstName = "Sara",
+                LastName = "Imani",
+                Mobile = "09998887777",
+                Age = 12,
+                Gender = "woman",
+                PatientImage = new BitmapImage(new Uri($"pack://application:,,,/DataBase;component/Avatar/c.png", UriKind.Absolute)),
+                Appointmeny = new DateTime(2024, 12, 11, 12, 00, 00),
+                StartTime = new TimeOnly(10,30),
+                EndTime = new TimeOnly(10,45),
+                Grade = "B",
+                Stages = new List<PatientModel.Stage>
+                {
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Follow_up,
+                    PatientModel.Stage.RadioTherapy,
+                    PatientModel.Stage.Follow_up,
+                    PatientModel.Stage.RadioTherapy,
+                    PatientModel.Stage.Registery,
+                },
+                Description = "Description for treatment level... bljhbkuhvycjgvhbvhgjyuhijhgyuhjggtyuihhjkmlkjbyuovuicvyicycvljknlbgfyguihjkmcghjdtfygujbkhvmghfjdrtfygubhkhghgvghbkhvjgycvhkjblljblblhjblhjbhjkbkjhbkjhbhkjbkhbkhjbkjhbmf"
+            },            new PatientModel()
+            {
+                Id = 8,
+                Task = "Scan Step 1",
+                FirstName = "Sara",
+                LastName = "Imani",
+                Mobile = "09998887777",
+                Age = 12,
+                Gender = "woman",
+                PatientImage = new BitmapImage(new Uri($"pack://application:,,,/DataBase;component/Avatar/c.png", UriKind.Absolute)),
+                Appointmeny = new DateTime(2024, 12, 11, 12, 00, 00),
+                StartTime = new TimeOnly(10,30),
+                EndTime = new TimeOnly(10,45),
+                Grade = "B",
+                Stages = new List<PatientModel.Stage>
+                {
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Follow_up,
+                    PatientModel.Stage.RadioTherapy,
+                    PatientModel.Stage.Follow_up,
+                    PatientModel.Stage.RadioTherapy,
+                    PatientModel.Stage.Registery,
+                },
+                Description = "Description for treatment level... bljhbkuhvycjgvhbvhgjyuhijhgyuhjggtyuihhjkmlkjbyuovuicvyicycvljknlbgfyguihjkmcghjdtfygujbkhvmghfjdrtfygubhkhghgvghbkhvjgycvhkjblljblblhjblhjbhjkbkjhbkjhbhkjbkhbkhjbkjhbmf"
+            },            new PatientModel()
+            {
+                Id = 8,
+                Task = "Scan Step 1",
+                FirstName = "Sara",
+                LastName = "Imani",
+                Mobile = "09998887777",
+                Age = 12,
+                Gender = "woman",
+                PatientImage = new BitmapImage(new Uri($"pack://application:,,,/DataBase;component/Avatar/c.png", UriKind.Absolute)),
+                Appointmeny = new DateTime(2024, 12, 11, 12, 00, 00),
+                StartTime = new TimeOnly(10,30),
+                EndTime = new TimeOnly(10,45),
+                Grade = "B",
+                Stages = new List<PatientModel.Stage>
+                {
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Follow_up,
+                    PatientModel.Stage.RadioTherapy,
+                    PatientModel.Stage.Follow_up,
+                    PatientModel.Stage.RadioTherapy,
+                    PatientModel.Stage.Registery,
+                },
+                Description = "Description for treatment level... bljhbkuhvycjgvhbvhgjyuhijhgyuhjggtyuihhjkmlkjbyuovuicvyicycvljknlbgfyguihjkmcghjdtfygujbkhvmghfjdrtfygubhkhghgvghbkhvjgycvhkjblljblblhjblhjbhjkbkjhbkjhbhkjbkhbkhjbkjhbmf"
+            },            new PatientModel()
+            {
+                Id = 8,
+                Task = "Scan Step 1",
+                FirstName = "Sara",
+                LastName = "Imani",
+                Mobile = "09998887777",
+                Age = 12,
+                Gender = "woman",
+                PatientImage = new BitmapImage(new Uri($"pack://application:,,,/DataBase;component/Avatar/c.png", UriKind.Absolute)),
+                Appointmeny = new DateTime(2024, 12, 11, 12, 00, 00),
+                StartTime = new TimeOnly(10,30),
+                EndTime = new TimeOnly(10,45),
+                Grade = "B",
+                Stages = new List<PatientModel.Stage>
+                {
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Follow_up,
+                    PatientModel.Stage.RadioTherapy,
+                    PatientModel.Stage.Follow_up,
+                    PatientModel.Stage.RadioTherapy,
+                    PatientModel.Stage.Registery,
+                },
+                Description = "Description for treatment level... bljhbkuhvycjgvhbvhgjyuhijhgyuhjggtyuihhjkmlkjbyuovuicvyicycvljknlbgfyguihjkmcghjdtfygujbkhvmghfjdrtfygubhkhghgvghbkhvjgycvhkjblljblblhjblhjbhjkbkjhbkjhbhkjbkhbkhjbkjhbmf"
+            },            new PatientModel()
+            {
+                Id = 8,
+                Task = "Scan Step 1",
+                FirstName = "Sara",
+                LastName = "Imani",
+                Mobile = "09998887777",
+                Age = 12,
+                Gender = "woman",
+                PatientImage = new BitmapImage(new Uri($"pack://application:,,,/DataBase;component/Avatar/c.png", UriKind.Absolute)),
+                Appointmeny = new DateTime(2024, 12, 11, 12, 00, 00),
+                StartTime = new TimeOnly(10,30),
+                EndTime = new TimeOnly(10,45),
+                Grade = "B",
+                Stages = new List<PatientModel.Stage>
+                {
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Follow_up,
+                    PatientModel.Stage.RadioTherapy,
+                    PatientModel.Stage.Follow_up,
+                    PatientModel.Stage.RadioTherapy,
+                    PatientModel.Stage.Registery,
+                },
+                Description = "Description for treatment level... bljhbkuhvycjgvhbvhgjyuhijhgyuhjggtyuihhjkmlkjbyuovuicvyicycvljknlbgfyguihjkmcghjdtfygujbkhvmghfjdrtfygubhkhghgvghbkhvjgycvhkjblljblblhjblhjbhjkbkjhbkjhbhkjbkhbkhjbkjhbmf"
+            },            new PatientModel()
+            {
+                Id = 8,
+                Task = "Scan Step 1",
+                FirstName = "Sara",
+                LastName = "Imani",
+                Mobile = "09998887777",
+                Age = 12,
+                Gender = "woman",
+                PatientImage = new BitmapImage(new Uri($"pack://application:,,,/DataBase;component/Avatar/c.png", UriKind.Absolute)),
+                Appointmeny = new DateTime(2024, 12, 11, 12, 00, 00),
+                StartTime = new TimeOnly(10,30),
+                EndTime = new TimeOnly(10,45),
+                Grade = "B",
+                Stages = new List<PatientModel.Stage>
+                {
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Follow_up,
+                    PatientModel.Stage.RadioTherapy,
+                    PatientModel.Stage.Follow_up,
+                    PatientModel.Stage.RadioTherapy,
+                    PatientModel.Stage.Registery,
+                },
+                Description = "Description for treatment level... bljhbkuhvycjgvhbvhgjyuhijhgyuhjggtyuihhjkmlkjbyuovuicvyicycvljknlbgfyguihjkmcghjdtfygujbkhvmghfjdrtfygubhkhghgvghbkhvjgycvhkjblljblblhjblhjbhjkbkjhbkjhbhkjbkhbkhjbkjhbmf"
+            },
         };
     }
 }
