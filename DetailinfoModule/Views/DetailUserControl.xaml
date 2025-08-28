@@ -66,7 +66,6 @@
                 </Trigger>
             </Style.Triggers>
         </Style>
-
     </UserControl.Resources>
 
     <Grid Background="Transparent" Margin="10 20">
@@ -78,9 +77,9 @@
 
         <Grid Grid.Row="0" Margin="5,2.5">
             <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="194"/>
                 <ColumnDefinition Width="*"/>
-                <ColumnDefinition Width="1.25*"/>
-                <ColumnDefinition Width="1.5*"/>
+                <ColumnDefinition Width="*"/>
             </Grid.ColumnDefinitions>
 
             <Border BorderThickness="2"
@@ -88,14 +87,13 @@
                     CornerRadius="10"
                     Background="Transparent"
                     Grid.Column="0"
-                    MaxWidth="200"
-                    MaxHeight="250"
-                    Padding="5">
+                    MinWidth="150"
+                    MinHeight="200">
                 <Image Source="{Binding Patient.PatientImage}"
-                       Stretch="UniformToFill">
-                    <!--<Image.Clip>
+                       Stretch="Uniform">
+                    <Image.Clip>
                         <RectangleGeometry RadiusX="9" RadiusY="9" Rect="0,0,190,240"/>
-                    </Image.Clip>-->
+                    </Image.Clip>
                 </Image>
             </Border>
 
@@ -162,9 +160,11 @@
                        FontSize="16" 
                        Foreground="White"/>
 
-               <ScrollViewer Grid.Row="1"
-                             HorizontalScrollBarVisibility="Auto"
-                             Padding="17,0,17,0">
+                <ScrollViewer Grid.Row="1"
+          HorizontalScrollBarVisibility="Auto"
+          VerticalScrollBarVisibility="Disabled"
+          VerticalAlignment="Stretch"
+          Padding="17,0,17,0">
                     <ScrollViewer.Resources>
                         <Style TargetType="{x:Type Thumb}">
                             <Setter Property="Background" Value="#2596be"/>
@@ -173,9 +173,9 @@
                                 <Setter.Value>
                                     <ControlTemplate TargetType="{x:Type Thumb}">
                                         <Border Background="{TemplateBinding Background}"
-                                      CornerRadius="6"
-                                      Margin="2"
-                                      Width="10"/>
+                                                CornerRadius="6"
+                                                Margin="2"
+                                                Height="10"/>
                                     </ControlTemplate>
                                 </Setter.Value>
                             </Setter>
@@ -190,13 +190,14 @@
                         </Style>
 
                         <Style TargetType="{x:Type ScrollBar}">
+
                             <Setter Property="Template">
                                 <Setter.Value>
                                     <ControlTemplate TargetType="{x:Type ScrollBar}">
                                         <Grid Background="Transparent">
-                                            <Track x:Name="PART_Track" IsDirectionReversed="True">
+                                            <Track x:Name="PART_Track">
                                                 <Track.Thumb>
-                                                    <Thumb Style="{StaticResource CustomThumbStyle}"/>
+                                                    <Thumb />
                                                 </Track.Thumb>
                                             </Track>
                                         </Grid>
@@ -206,49 +207,53 @@
                         </Style>
                     </ScrollViewer.Resources>
 
-                    <ItemsControl ItemsSource="{Binding CarePath}">
-                        <ItemsControl.ItemsPanel>
-                            <ItemsPanelTemplate>
-                                <StackPanel Orientation="Horizontal" VerticalAlignment="Center" HorizontalAlignment="Center"/>
-                            </ItemsPanelTemplate>
-                        </ItemsControl.ItemsPanel>
 
-                        <ItemsControl.ItemTemplate>
-                            <DataTemplate>
-                                <StackPanel Margin="2" HorizontalAlignment="Center" 
-                                            Style="{StaticResource HoverScaleStackPanel}">
-                    
-                                    <telerik:RadButton Style="{StaticResource FlatButtonStyle}"
-                                                       Command="{Binding DataContext.currentTask, RelativeSource={RelativeSource AncestorType=UserControl}}"
-                                                       IsEnabled="{Binding isenalbed}"
-                                                       Foreground="{Binding ForeColor}" 
-                                                       Width="100" Height="100" 
-                                                       VerticalAlignment="Center"
-                                                       CommandParameter="{Binding StepName}">
-                                        <StackPanel>
-                                            <Image Source="{Binding StepIcon}"/>
-                                        </StackPanel>
-                                    </telerik:RadButton>
+                    <StackPanel Orientation="Horizontal" 
+                                HorizontalAlignment="Center" 
+                                VerticalAlignment="Center">
 
-                                    <TextBlock Text="{Binding StepName}" 
-                                               HorizontalAlignment="Center" 
-                                               TextWrapping="Wrap" 
-                                               Width="100" 
-                                               TextAlignment="Center"
-                                               Foreground="White"
-                                               Margin="5"/>
+                        <ItemsControl  ItemsSource="{Binding CarePath}">
+                            <ItemsControl.ItemsPanel>
+                                <ItemsPanelTemplate>
+                                    <StackPanel Orientation="Horizontal" VerticalAlignment="Center"/>
+                                </ItemsPanelTemplate>
+                            </ItemsControl.ItemsPanel>
 
-                                    <Rectangle Width="60" Height="4" Fill="Aqua" 
-                                               VerticalAlignment="Center" 
-                                               Margin="15"
-                                               RadiusX="3" RadiusY="3"
-                                               Visibility="{Binding Visibility}"/>
-                                </StackPanel>
-                            </DataTemplate>
-                        </ItemsControl.ItemTemplate>
-                    </ItemsControl>
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <StackPanel Margin="2" HorizontalAlignment="Center" Style="{StaticResource HoverScaleStackPanel}">
+                                        <telerik:RadButton Style="{StaticResource FlatButtonStyle}"
+                            Command="{Binding DataContext.currentTask, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                            IsEnabled="{Binding isenalbed}"
+                            Foreground="{Binding ForeColor}" 
+                            Width="100" Height="100" 
+                            VerticalAlignment="Center"
+                            CommandParameter="{Binding StepName}">
+                                            <StackPanel>
+                                                <Image Source="{Binding StepIcon}"/>
+                                            </StackPanel>
+                                        </telerik:RadButton>
+
+                                        <TextBlock Text="{Binding StepName}" 
+                               HorizontalAlignment="Center" 
+                               TextWrapping="Wrap" 
+                               Width="100" 
+                               TextAlignment="Center"
+                               Foreground="White"
+                               Margin="5"/>
+
+                                        <Rectangle Width="60" Height="4" Fill="Aqua" 
+                                   VerticalAlignment="Center" 
+                                   Margin="15"
+                                   RadiusX="3" RadiusY="3"
+                                   Visibility="{Binding Visibility}"/>
+                                    </StackPanel>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+
+                    </StackPanel>
                 </ScrollViewer>
-
             </Grid>
         </Border>
     </Grid>
