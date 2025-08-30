@@ -13,7 +13,7 @@ namespace TabPatientModule.ViewModels
     {
         public ObservableCollection<DateTime> AvailableAppointmentDates { get; set; }
         public ObservableCollection<PatientModel> AllPatients { get; set; }
-
+        //public string Description { get; set; }
         public LoadPatientService LoadPatientService { get; set; }
         public DelegateCommand SelectedItemChangedCommand { get; set; }
 
@@ -91,5 +91,9 @@ namespace TabPatientModule.ViewModels
 
             FilteredPatients = new ObservableCollection<PatientModel>(filtered);
         }
+        //private void FillDescription()
+        //{
+
+        //}
     }
 }
