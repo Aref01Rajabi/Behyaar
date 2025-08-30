@@ -1,10 +1,8 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+using System.Windows;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
+
 
 namespace DataBase.Models
 {
@@ -33,20 +31,20 @@ namespace DataBase.Models
             RadioTherapy,
             Follow_up
         }
-        public ImageSource StepIcon
+        public DrawingImage StepIcon
         {
             get
             {
                 if (Stages.Count == 0)
-                    return new BitmapImage(new Uri("pack://application:,,,/DataBase;component/Icons/default.png", UriKind.Absolute));
+                    return (DrawingImage)Application.Current.Resources[Stages.Last().ToString()];
 
-                return new BitmapImage(new Uri($"pack://application:,,,/DataBase;component/Icons/{Stages.Last()}.png", UriKind.Absolute));
+                return (DrawingImage)Application.Current.Resources[Stages.Last().ToString()];
             }
         }
 
-        //public ImageSource GetStepIcon()
-        //{
-        //    return new BitmapImage(new Uri($"pack://application:,,,/DataBase;component/Icons/{Stages.Last()}.png", UriKind.Absolute));
-        //}
+        public ImageSource GetStepIcon()
+        {
+            return new BitmapImage(new Uri($"pack://application:,,,/DataBase;component/Icons/{Stages.Last()}.png", UriKind.Absolute));
+        }
     }
 }

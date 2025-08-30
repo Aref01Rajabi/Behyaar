@@ -13,6 +13,6 @@ namespace DataBase.Models
         public string StepName { get; set; }
         public Brush ForeColor { get; set; }
         public Visibility Visibility { get; set; }
-        public ImageSource StepIcon { get; set; }
+        public DrawingImage StepIcon { get; set; }
     }
 }

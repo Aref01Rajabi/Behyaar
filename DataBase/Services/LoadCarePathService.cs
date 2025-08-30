@@ -14,8 +14,7 @@ namespace DataBase.LoadCarePathService
 {
     public class LoadCarePathService : ILoadCarePathService
     {
-        Brush forBrush = (Brush)new BrushConverter().ConvertFromString("#0a4042");
-        Brush borderBrush = (Brush)new BrushConverter().ConvertFromString("#043638");
+
         public ObservableCollection<TreatmentStepModel> Load_CarePath(PatientModel patient)
         {
 
@@ -28,9 +27,9 @@ namespace DataBase.LoadCarePathService
                 steps.Add(new TreatmentStepModel
                 {
                     StepName = patient.Stages[i].ToString(),
-                    ForeColor = (i + 1 == totalSteps) ? forBrush : Brushes.Aqua,
                     Visibility = (i + 1 == totalSteps) ? Visibility.Visible : Visibility.Collapsed,
-                    StepIcon = new BitmapImage(new Uri($"pack://application:,,,/DataBase;component/Icons/{patient.Stages[i]}.png", UriKind.Absolute))
+                    StepIcon = (DrawingImage)Application.Current.Resources[patient.Stages[i].ToString()]
+                    //StepIcon = new BitmapImage(new Uri($"pack://application:,,,/DataBase;component/Icons/{patient.Stages[i]}.png", UriKind.Absolute))
 
                 });
             }

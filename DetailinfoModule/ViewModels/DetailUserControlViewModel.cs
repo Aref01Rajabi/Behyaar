@@ -55,8 +55,7 @@ namespace DetailinfoModule.ViewModels
                     "Registery" => "RegisteryUserControl",
                     "Scan" => "ScanUserControl",
                     "RadioTherapy" => "RadioTherapyUserControl",
-                    "Follow_up" => "FollowUpUserControl",
-                    _ => throw new NotImplementedException()
+                    "Follow_up" => "FollowUpUserControl"
                 };
 
                 _regionManager.RequestNavigate("ContentRegion", viewName);
