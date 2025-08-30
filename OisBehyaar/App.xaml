@@ -5,6 +5,11 @@
              xmlns:prism="http://prismlibrary.com/" 
                         xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation">
     <Application.Resources>
-        
+        <ResourceDictionary>
+            <!-- Add your ResourceDictionary file -->
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="pack://application:,,,/DataBase;component/Icons/Dictionary1.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
     </Application.Resources>
 </prism:PrismApplication>

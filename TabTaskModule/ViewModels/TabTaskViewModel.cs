@@ -107,5 +107,7 @@ namespace TabTaskModule.ViewModels
 
             FilteredTasks = new ObservableCollection<PatientModel>(filtered);
         }
+
+       
     }
 }
