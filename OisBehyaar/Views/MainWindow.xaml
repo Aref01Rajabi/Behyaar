@@ -35,7 +35,7 @@
                     <Label Grid.Column="0" Content="Behyaar" FontSize="17" Foreground="LightCyan" FontWeight="Bold" Height="30" Width="100" VerticalAlignment="Center" HorizontalAlignment="Left"/>
                 </DockPanel>
 
-                <telerik:RadMenu FontWeight="Bold" Grid.Column="1" Background="#112c41" telerik:StyleManager.Theme="Expression_Dark" Height="28" VerticalAlignment="Center">
+                <telerik:RadMenu FontWeight="Bold" Grid.Column="1" Background="Transparent" telerik:StyleManager.Theme="Expression_Dark" Height="28" VerticalAlignment="Center">
                     <telerik:RadMenuItem FontSize="13" VerticalContentAlignment="Center" HorizontalContentAlignment="Center" Header="File" Height="30" Width="50">
                         <telerik:RadMenuItem Header="asdasd"/>
                         <telerik:RadMenuItem Header="asdasd"/>
