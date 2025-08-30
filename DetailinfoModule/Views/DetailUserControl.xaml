@@ -85,17 +85,24 @@
             <Border BorderThickness="2"
                     BorderBrush="#2596be"
                     CornerRadius="10"
-                    Background="Transparent"
                     Grid.Column="0"
                     MaxWidth="200"
-                    MaxHeight="250"
-                    Padding="5">
-                <Image Source="{Binding Patient.PatientImage}"
-                       Stretch="UniformToFill" HorizontalAlignment="Center">
-                    <!--<Image.Clip>
-                        <RectangleGeometry RadiusX="9" RadiusY="9" Rect="0,0,190,240"/>
-                    </Image.Clip>-->
-                </Image>
+                    MaxHeight="250">
+                <Border.Background>
+                    <ImageBrush ImageSource="{Binding Patient.PatientImage}" Stretch="UniformToFill"/>
+                </Border.Background>
+                <TextBlock Text="Patient Image" HorizontalAlignment="Center" VerticalAlignment="Center" FontWeight="Bold">
+                    <TextBlock.Style>
+                        <Style TargetType="TextBlock">
+                            <Setter Property="Visibility" Value="Collapsed"/>
+                            <Style.Triggers>
+                                <DataTrigger Binding="{Binding Patient.PatientImage}" Value="{x:Null}">
+                                    <Setter Property="Visibility" Value="Visible"/>
+                                </DataTrigger>
+                            </Style.Triggers>
+                        </Style>
+                    </TextBlock.Style>
+                </TextBlock>
             </Border>
 
             <Border CornerRadius="10" BorderBrush="#2596be" BorderThickness="2" Background="Transparent" Grid.Column="1" Padding="10" Margin="2.5,0">
