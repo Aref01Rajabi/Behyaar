@@ -10,9 +10,9 @@
         <DropShadowEffect x:Key="DropShadow" 
                       BlurRadius="10" 
                       Direction="270" 
-                      ShadowDepth="2" 
+                      ShadowDepth="3" 
                       Color="Black" 
-                      Opacity="0.5"/>
+                      Opacity="1"/>
 
         <Style x:Key="FlatButtonStyle" TargetType="telerik:RadButton">
             <Setter Property="Width" Value="60"/>
@@ -231,12 +231,12 @@
                                 <DataTemplate>
                                     <StackPanel Margin="2" HorizontalAlignment="Center" Style="{StaticResource HoverScaleStackPanel}">
                                         <telerik:RadButton Style="{StaticResource FlatButtonStyle}"
-                            Command="{Binding DataContext.currentTask, RelativeSource={RelativeSource AncestorType=UserControl}}"
-                            IsEnabled="{Binding isenalbed}"
-                            Foreground="{Binding ForeColor}" 
-                            Width="100" Height="100" 
-                            VerticalAlignment="Center"
-                            CommandParameter="{Binding StepName}">
+                                                           Command="{Binding DataContext.currentTask, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                                           IsEnabled="{Binding isenalbed}"
+                                                           Foreground="{Binding ForeColor}" 
+                                                           Width="100" Height="100" 
+                                                           VerticalAlignment="Center"
+                                                           CommandParameter="{Binding StepName}">
                                             <StackPanel>
                                                 <Image Source="{Binding StepIcon}"/>
                                             </StackPanel>

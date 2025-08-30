@@ -135,6 +135,10 @@ namespace DataBase.Services
                     PatientModel.Stage.Follow_up,
                     PatientModel.Stage.RadioTherapy,
                     PatientModel.Stage.Registery,
+                    PatientModel.Stage.Follow_up,
+                    PatientModel.Stage.Follow_up,
+                    PatientModel.Stage.Follow_up,
+
                 },
                 Description = "Description for treatment level... bljhbkuhvycjgvhbvhgjyuhijhgyuhjggty uihhjkmlkjbyuovu icvyicycvljknlb gfyguihjkmcg hjdtfygujb khvmg h fjd rtfy gubhkh ghgv ghbkhv jgyc vhkjbllj bl blhjblh bhj kbkjhbk jh bhk j bk hbk hj bk jhbmf"
             },
@@ -158,10 +162,8 @@ namespace DataBase.Services
                     PatientModel.Stage.Scan,
                     PatientModel.Stage.Follow_up,
                     PatientModel.Stage.RadioTherapy,
-                    PatientModel.Stage.Registery,
-                    PatientModel.Stage.RadioTherapy,
-                    PatientModel.Stage.RadioTherapy,
                     PatientModel.Stage.Scan,
+                    PatientModel.Stage.Follow_up,
                     PatientModel.Stage.RadioTherapy,
                     PatientModel.Stage.RadioTherapy,
                 },
@@ -207,6 +209,17 @@ namespace DataBase.Services
                 Stages = new List<PatientModel.Stage>
                 {
                     PatientModel.Stage.Registery,
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Registery,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
                     PatientModel.Stage.Scan,
                     PatientModel.Stage.Scan,
                     PatientModel.Stage.Follow_up
@@ -234,11 +247,16 @@ namespace DataBase.Services
                     PatientModel.Stage.Follow_up,
                     PatientModel.Stage.RadioTherapy,
                     PatientModel.Stage.Registery,
-                    PatientModel.Stage.RadioTherapy,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
                     PatientModel.Stage.RadioTherapy,
                     PatientModel.Stage.Scan,
                     PatientModel.Stage.RadioTherapy,
                     PatientModel.Stage.RadioTherapy,
+                    PatientModel.Stage.RadioTherapy,
+
                 },
                 Description = "Description for treatment level... \nlevel 5 of radio"
             },
@@ -265,6 +283,10 @@ namespace DataBase.Services
                     PatientModel.Stage.RadioTherapy,
                     PatientModel.Stage.Follow_up,
                     PatientModel.Stage.RadioTherapy,
+                    PatientModel.Stage.Follow_up,
+                    PatientModel.Stage.Follow_up,
+                    PatientModel.Stage.Follow_up,
+                    PatientModel.Stage.Follow_up,
                     PatientModel.Stage.Registery,
                 },
                 Description = "Description for treatment level... bljhbkuhvycjgvhbvhgjyuhijhgyuhjggty uihhjkmlkjbyuovu icvyicycvljknlb gfyguihjkmcg hjdtfygujb khvmg h fjd rtfy gubhkh ghgv ghbkhv jgyc vhkjbllj bl blhjblh bhj kbkjhbk jh bhk j bk hbk hj bk jhbmf"
@@ -286,6 +308,9 @@ namespace DataBase.Services
                 Stages = new List<PatientModel.Stage>
                 {
                     PatientModel.Stage.Registery,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
+                    PatientModel.Stage.Scan,
                     PatientModel.Stage.Scan,
                     PatientModel.Stage.Scan,
                     PatientModel.Stage.Follow_up,
@@ -317,7 +342,12 @@ namespace DataBase.Services
                     PatientModel.Stage.Follow_up,
                     PatientModel.Stage.RadioTherapy,
                     PatientModel.Stage.Follow_up,
+                    PatientModel.Stage.Follow_up,
+                    PatientModel.Stage.Follow_up,
+                    PatientModel.Stage.Follow_up,
                     PatientModel.Stage.RadioTherapy,
+                    PatientModel.Stage.Follow_up,
+                    PatientModel.Stage.Follow_up,
                     PatientModel.Stage.Registery,
                 },
                 Description = "Description for treatment level... bljhbku hvycj bvhgjyuhi jhg yuhjg gt yuihhj kmlkj byu ovui cvyicyc vljknlbgf yg u ihjk mcgh jdtfy gujb khv mghfjdrtfygubhkhghgvghbkhvjgycvhkjblljblblhjblhjbhjkbkjhbkjhbhkjbkhbkhjbkjhbmf"
