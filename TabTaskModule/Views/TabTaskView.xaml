@@ -95,8 +95,8 @@
                     </Grid>
 
                     <Grid Grid.Row="1" Margin="1 0 10 -6" >
-                        <TextBlock TextWrapping="Wrap" HorizontalAlignment="Left" Text="{Binding Description}" Width="auto" MaxWidth="220" FontSize="9.5" Foreground="#F0D9C4" Margin="5,0"/>
-                    </Grid>
+                        <TextBlock TextWrapping="Wrap" TextTrimming="CharacterEllipsis" HorizontalAlignment="Left" Text="{Binding Description}" Width="auto" MaxWidth="220" FontSize="9.5" Foreground="#F0D9C4" Margin="5,0"/>
+                    </Grid> 
                     
                 </Grid>
                 
