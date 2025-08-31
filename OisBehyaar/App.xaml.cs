@@ -1,9 +1,11 @@
 ﻿using DataBase.Interfaces;
 using DataBase.LoadCarePathService;
 using DataBase.Services;
+using DryIoc;
 using OisBehyaar.Views;
 using Prism.Ioc;
 using Prism.Modularity;
+using Prism.Regions;
 using System.Windows;
 using TabTimeLineModule.ViewModels;
 
