@@ -111,7 +111,7 @@
                             <ImageBrush ImageSource="{Binding PatientImage}" Stretch="UniformToFill"/>
                         </Ellipse.Fill>
                     </Ellipse>
-                    <Image Grid.Column="0" Source="{Binding StepIcon}" Width="35" Height="35" Margin="5 5 5 0" HorizontalAlignment="Right"/>
+                    <Image Grid.Column="0" Source="{Binding StepIcon}" Width="35" Height="35" Margin="10 5 5 0" HorizontalAlignment="Right"/>
                 </Grid>
             </Grid>
             
