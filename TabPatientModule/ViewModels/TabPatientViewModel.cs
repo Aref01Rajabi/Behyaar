@@ -5,15 +5,30 @@ using System.Collections.ObjectModel;
 using DataBase.Models;
 using DataBase.Services;
 using Prism.Commands;
+using Prism.Regions;
+using System.Collections.Generic;
 
 
 namespace TabPatientModule.ViewModels
 {
-    public class TabPatientViewModel : BindableBase
+    public class TabPatientViewModel : BindableBase, INavigationAware
     {
-        public ObservableCollection<DateTime> AvailableAppointmentDates { get; set; }
+        //public ObservableCollection<DateTime> AvailableAppointmentDates
+        //{ get => availableAppointmentDates;
+        //    set { availableAppointmentDates = value;
+        //        RaisePropertyChanged();
+        //    }
+        //}
+
+        private ObservableCollection<DateTime> _availableAppointmentDates;
+        public ObservableCollection<DateTime> AvailableAppointmentDates
+        {
+            get { return _availableAppointmentDates; }
+            set { SetProperty(ref _availableAppointmentDates, value); }
+        }
+
         public ObservableCollection<PatientModel> AllPatients { get; set; }
-        //public string Description { get; set; }
+
         public LoadPatientService LoadPatientService { get; set; }
         public DelegateCommand SelectedItemChangedCommand { get; set; }
 
@@ -53,6 +68,8 @@ namespace TabPatientModule.ViewModels
         }
 
         private ObservableCollection<PatientModel> _filteredPatients;
+        private ObservableCollection<DateTime> availableAppointmentDates;
+
         public ObservableCollection<PatientModel> FilteredPatients
         {
             get => _filteredPatients;
@@ -62,13 +79,6 @@ namespace TabPatientModule.ViewModels
         public TabPatientViewModel(LoadPatientService loadPatientService)
         {
             AllPatients = DataBase.Services.LoadPatientService.Patients;
-
-            AvailableAppointmentDates = new ObservableCollection<DateTime>(
-                AllPatients.Select(p => p.Appointmeny.Date)
-                          .Distinct()
-                          .OrderBy(d => d)
-            );
-
             FilteredPatients = new ObservableCollection<PatientModel>(AllPatients);
             LoadPatientService = loadPatientService;
             SelectedItemChangedCommand = new DelegateCommand(SendPatienDeltialInfoToDB);
@@ -91,9 +101,28 @@ namespace TabPatientModule.ViewModels
 
             FilteredPatients = new ObservableCollection<PatientModel>(filtered);
         }
-        //private void FillDescription()
-        //{
 
-        //}
+        public void OnNavigatedTo(NavigationContext navigationContext)
+        {
+            //var parameters = new NavigationParameters();
+            AvailableAppointmentDates = new ObservableCollection<DateTime>(
+                AllPatients.Select(p => p.Appointmeny.Date)
+                          .Distinct()
+                          .OrderBy(d => d)
+            );
+            //parameters.Add("AvailableDates", AvailableAppointmentDates.ToList());
+            //var dates = navigationContext.Parameters["AvailableDates"] as List<DateTime>;
+            //AvailableAppointmentDates = new ObservableCollection<DateTime>(dates);
+            //navigationContext.Parameters.Add("AvailableAppointmentDates", AvailableAppointmentDates);
+        }
+
+        public bool IsNavigationTarget(NavigationContext navigationContext)
+        {
+            return true;
+        }
+
+        public void OnNavigatedFrom(NavigationContext navigationContext)
+        {
+        }
     }
 }

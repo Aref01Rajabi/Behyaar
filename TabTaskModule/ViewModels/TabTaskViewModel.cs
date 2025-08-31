@@ -11,13 +11,19 @@ using DataBase.Services;
 using DataBase.Interfaces;
 using System.Windows.Media;
 using DataBase.LoadCarePathService;
+using System.ComponentModel;
+using Prism.Regions;
 
 namespace TabTaskModule.ViewModels
 {
-    public class TabTaskViewModel : BindableBase
+    public class TabTaskViewModel : BindableBase, INavigationAware
     {
-
-        public ObservableCollection<DateTime> AvailableAppointmentDates { get; }
+        private ObservableCollection<DateTime> _availableAppointmentDates;
+        public ObservableCollection<DateTime> AvailableAppointmentDates
+        {
+            get { return _availableAppointmentDates; }
+            set { SetProperty(ref _availableAppointmentDates, value); }
+        }
         public ObservableCollection<PatientModel> AllPatients { get; set; }
         public LoadPatientService LoadPatientService { get; set; }
 
@@ -73,23 +79,11 @@ namespace TabTaskModule.ViewModels
         public TabTaskViewModel(LoadPatientService loadPatientService,LoadCarePathService loadCarePathService)
         {
             AllPatients = DataBase.Services.LoadPatientService.Patients;
-
-            AvailableAppointmentDates = new ObservableCollection<DateTime>(
-                            AllPatients.Select(p => p.Appointmeny.Date)
-                                      .Distinct()
-                                      .OrderBy(d => d)
-                        );
-
             FilteredTasks = new ObservableCollection<PatientModel>(AllPatients);
             LoadPatientService = loadPatientService;
             SelectedItemChangedCommand = new DelegateCommand(SendPatienDeltialInfoToDB);
  
         }
-
-
-
-
-
 
         public void ApplyFiltersForTasks()
         {
@@ -108,6 +102,22 @@ namespace TabTaskModule.ViewModels
             FilteredTasks = new ObservableCollection<PatientModel>(filtered);
         }
 
-       
+        public bool IsNavigationTarget(NavigationContext navigationContext)
+        {
+            return true;
+        }
+
+        public void OnNavigatedFrom(NavigationContext navigationContext)
+        {
+        }
+
+        public void OnNavigatedTo(NavigationContext navigationContext)
+        {
+            AvailableAppointmentDates = new ObservableCollection<DateTime>(
+                            AllPatients.Select(p => p.Appointmeny.Date)
+                                      .Distinct()
+                                      .OrderBy(d => d)
+                        );
+        }
     }
 }
