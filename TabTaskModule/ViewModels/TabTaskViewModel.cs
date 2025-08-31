@@ -81,7 +81,7 @@ namespace TabTaskModule.ViewModels
             LoadPatientService = loadPatientService;
             SelectedItemChangedCommand = new DelegateCommand(SendPatienDeltialInfoToDB);
  
-        }
+        }  
 
         public void ApplyFiltersForTasks()
         {

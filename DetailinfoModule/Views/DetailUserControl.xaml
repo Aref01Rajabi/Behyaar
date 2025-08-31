@@ -245,7 +245,7 @@
                                                            Width="100" Height="100" 
                                                            VerticalAlignment="Center"
                                                            CommandParameter="{Binding StepName}">
-                                            <StackPanel>
+                                            <StackPanel Margin="15">
                                                 <Image Source="{Binding StepIcon}" Stretch="Uniform"/>
                                             </StackPanel>
                                         </telerik:RadButton>
