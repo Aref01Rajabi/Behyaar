@@ -10,6 +10,7 @@ using DataBase.Models;
 using DataBase.Services;
 using DataBase.Interfaces;
 using System.Windows.Media;
+using Prism.Regions;
 
 namespace TabTaskModule.ViewModels
 {
