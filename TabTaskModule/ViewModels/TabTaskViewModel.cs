@@ -10,7 +10,6 @@ using DataBase.Models;
 using DataBase.Services;
 using DataBase.Interfaces;
 using System.Windows.Media;
-using DataBase.LoadCarePathService;
 
 namespace TabTaskModule.ViewModels
 {
@@ -70,7 +69,7 @@ namespace TabTaskModule.ViewModels
         }
 
 
-        public TabTaskViewModel(LoadPatientService loadPatientService,LoadCarePathService loadCarePathService)
+        public TabTaskViewModel(LoadPatientService loadPatientService)
         {
             AllPatients = DataBase.Services.LoadPatientService.Patients;
 

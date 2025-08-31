@@ -33,4 +33,45 @@
         </DrawingImage.Drawing>
     </DrawingImage>
 
+    <DrawingImage x:Key="HospitalIcon">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <DrawingGroup.Children>
+                    <DrawingGroup>
+                        <DrawingGroup.Children>
+                            <GeometryDrawing Pen="{x:Null}">
+                                <GeometryDrawing.Brush>
+                                    <LinearGradientBrush StartPoint="32,26.5" EndPoint="32,45.515" MappingMode="Absolute" SpreadMethod="Reflect" Opacity="1">
+                                        <LinearGradientBrush.GradientStops>
+                                            <GradientStop Color="#FF6DC7FF" Offset="0" />
+                                            <GradientStop Color="#FFE6ABFF" Offset="1" />
+                                        </LinearGradientBrush.GradientStops>
+                                    </LinearGradientBrush>
+                                </GeometryDrawing.Brush>
+                                <GeometryDrawing.Geometry>
+                                    <PathGeometry FillRule="Nonzero" Figures="M39.999,34L34,34 34,28.001C34,27.449,33.552,27,33,27L31,27C30.448,27,30,27.449,30,28.001L30,34 24.001,34C23.448,34,23,34.448,23,35.001L23,37.001C23,37.553,23.448,38.001,24.001,38.001L30,38.001 30,44.001C30,44.553,30.448,45.001,31,45.001L33,45.001C33.552,45.001,34,44.553,34,44.001L34,38.001 39.999,38.001C40.552,38,41,37.553,41,37L41,35C41,34.448,40.552,34,39.999,34z" />
+                                </GeometryDrawing.Geometry>
+                            </GeometryDrawing>
+                            <GeometryDrawing Pen="{x:Null}">
+                                <GeometryDrawing.Brush>
+                                    <LinearGradientBrush StartPoint="32,6.669" EndPoint="32,57.838" MappingMode="Absolute" SpreadMethod="Reflect" Opacity="1">
+                                        <LinearGradientBrush.GradientStops>
+                                            <GradientStop Color="#FF1A6DFF" Offset="0" />
+                                            <GradientStop Color="#FFC822FF" Offset="1" />
+                                        </LinearGradientBrush.GradientStops>
+                                    </LinearGradientBrush>
+                                </GeometryDrawing.Brush>
+                                <GeometryDrawing.Geometry>
+                                    <PathGeometry FillRule="Nonzero" Figures="M53,50.999L53,30.686C53,30.882 53.662,31.001 54.022,31.001 54.317,31.001 54.614,30.933 54.891999999999996,30.795 55.562,30.463 55.98,29.791 55.983999999999995,29.041L55.99999999999999,25.463C56.001999999999995,24.842000000000002,55.706999999999994,24.25,55.21099999999999,23.879L33.172,7.392C32.471,6.869000000000001,31.529999999999998,6.868,30.827999999999996,7.392L8.79,23.879C8.295,24.25,8,24.842,8.002,25.464L8.018,29.041999999999998C8.022,29.790999999999997 8.439,30.464 9.109,30.796 9.721,31.1 10,31.047 11,30.691L11,51C9,51,8,52.346000000000004,8,54L8,57 56,57 56,53.999C56,52.345,54,50.999,53,50.999z M10.017,29.032L9.988,25.48 31.975,8.994 53.998,25.45 54.05,29 54.047999999999995,29 33.177,13.309C32.83,13.049 32.415,12.92 32,12.92 31.585,12.92 31.17,13.051 30.824,13.312L10.017,29.032z M13,49L21,49 21,47 13,47 13,45 17,45 17,43 13,43 13,29.213 31.975,14.912 51,29.216 51,43 47,43 47,45 51,45 51,47 43,47 43,49 51,49 51,51 13,51 13,49z M54,55L10,55 10,53.999C10,53.448,10.45,53,11.002,53L52.999,53C53.55,53,54,53.448,54,53.999L54,55z" />
+                                </GeometryDrawing.Geometry>
+                            </GeometryDrawing>
+                        </DrawingGroup.Children>
+                        <DrawingGroup.ClipGeometry>
+                            <RectangleGeometry Rect="0,0,64,64" />
+                        </DrawingGroup.ClipGeometry>
+                    </DrawingGroup>
+                </DrawingGroup.Children>
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
 </ResourceDictionary>

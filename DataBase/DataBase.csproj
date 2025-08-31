@@ -11,7 +11,6 @@
     <None Remove="Avatar\b.jpg" />
     <None Remove="Avatar\c.png" />
     <None Remove="Avatar\d.jpg" />
-    <None Remove="Icons\hospital_512px.png" />
   </ItemGroup>
 
   <ItemGroup>
@@ -26,9 +25,6 @@
     <Resource Include="Avatar\b.jpg" />
     <Resource Include="Avatar\c.png" />
     <Resource Include="Avatar\d.jpg" />
-    <Resource Include="Icons\hospital_512px.png">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Resource>
     <Resource Include="Icons\IconsDictionary.xaml" />
   </ItemGroup>
 
