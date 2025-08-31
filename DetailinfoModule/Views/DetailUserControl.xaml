@@ -70,18 +70,24 @@
 
     <Grid Background="Transparent" Margin="10 20">
         <Grid.RowDefinitions>
+            <!-- Patient Image , Basic Info , Description -->
             <RowDefinition Height="1.5*"/>
+            <!-- Advanced Info -->
             <RowDefinition Height="*"/>
+            <!-- Care Path -->
             <RowDefinition Height="2*"/>
         </Grid.RowDefinitions>
 
         <Grid Grid.Row="0" Margin="5,2.5">
             <Grid.ColumnDefinitions>
+                <!-- Patient Image -->
                 <ColumnDefinition Width="*"/>
+                <!-- Basic Info -->
                 <ColumnDefinition Width="*"/>
+                <!-- Description -->
                 <ColumnDefinition Width="2*"/>
             </Grid.ColumnDefinitions>
-
+            <!--Patient Image-->
             <Border BorderThickness="2"
                     BorderBrush="#2596be"
                     CornerRadius="10"
@@ -104,7 +110,7 @@
                     </TextBlock.Style>
                 </TextBlock>
             </Border>
-
+            <!-- Basic Info  -->
             <Border CornerRadius="10" BorderBrush="#2596be" BorderThickness="2" Background="Transparent" Grid.Column="1" Padding="10" Margin="2.5,0">
                 <StackPanel Orientation="Vertical">
                     <StackPanel Orientation="Horizontal" Margin="0,5" >
@@ -125,12 +131,12 @@
                     </StackPanel>
                 </StackPanel>
             </Border>
-
+            <!-- Description -->
             <Border CornerRadius="10" BorderBrush="#2596be" BorderThickness="2"  Background="Transparent" Grid.Column="2" Padding="10" Margin="0">
                 <TextBlock Text="{Binding Patient.Description}" TextWrapping="Wrap"/>
             </Border>
         </Grid>
-
+        <!-- Care Path -->
         <Border CornerRadius="10" BorderBrush="#2596be" BorderThickness="2" Background="Transparent" Grid.Row="1" Margin="5,0,0,2" Padding="10">
             <StackPanel>
                 <StackPanel Orientation="Horizontal" Margin="5">

@@ -18,10 +18,10 @@ namespace DataBase.LoadCarePathService
         public ObservableCollection<TreatmentStepModel> Load_CarePath(PatientModel patient)
         {
 
-
+            // Create an ObservableCollection to hold the treatment steps
             var steps = new ObservableCollection<TreatmentStepModel>();
             int totalSteps = patient.Stages.Count;
-
+            // Iterate through the patient's stages and create TreatmentStepModel instances
             for (int i = 0; i < totalSteps; i++)
             {
                 steps.Add(new TreatmentStepModel
@@ -29,7 +29,6 @@ namespace DataBase.LoadCarePathService
                     StepName = patient.Stages[i].ToString(),
                     Visibility = (i + 1 == totalSteps) ? Visibility.Visible : Visibility.Collapsed,
                     StepIcon = (DrawingImage)Application.Current.Resources[patient.Stages[i].ToString()]
-                    //StepIcon = new BitmapImage(new Uri($"pack://application:,,,/DataBase;component/Icons/{patient.Stages[i]}.png", UriKind.Absolute))
 
                 });
             }
